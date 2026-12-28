@@ -1,0 +1,14 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+*.cmd text eol=crlf
+
+# Model weights, quantized caches and adapters
+*.safetensors filter=lfs diff=lfs merge=lfs -text -eol
+*.gguf filter=lfs diff=lfs merge=lfs -text -eol
+*.bin filter=lfs diff=lfs merge=lfs -text -eol
+*.pt filter=lfs diff=lfs merge=lfs -text -eol
+*.pth filter=lfs diff=lfs merge=lfs -text -eol
+*.nstore filter=lfs diff=lfs merge=lfs -text -eol
+*.ckpt filter=lfs diff=lfs merge=lfs -text -eol
+*.onnx filter=lfs diff=lfs merge=lfs -text -eol

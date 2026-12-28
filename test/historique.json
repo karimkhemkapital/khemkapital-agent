@@ -1,0 +1,452 @@
+[
+  {
+    "task": "t1_heat_cn",
+    "timestamp": "2026-12-28T09:04:41Z",
+    "role": "LLM_1",
+    "source": "tool",
+    "block_hash": "6b97740c23797c685fab3d6d3c3a9573ebd483ad130f774e3a046f94e57ad18a",
+    "content_sha256": "c742ec1eabcafedf0ced16c2ee7079dd1ea8232d10293108e3dfbf336fb04be3",
+    "vault_match": true
+  },
+  {
+    "task": "t1_heat_cn",
+    "timestamp": "2026-12-28T09:04:42Z",
+    "role": "LLM_1",
+    "source": "runtime",
+    "block_hash": "2f2f86a4aa7b308809ec6ee58e7ed0ea19b4a9599cd1eece25b6dbd6b4a2dee4",
+    "content_sha256": "45d09a0a7ac20e82f32e44952c7efc70252a97576c3c7b5d6c70ebff1dceef7b",
+    "vault_match": false
+  },
+  {
+    "task": "t2_kepler_verlet",
+    "timestamp": "2026-12-28T08:08:11Z",
+    "role": "LLM_1",
+    "source": "truncation",
+    "block_hash": "05063712aa9156cf7e01c4a8e2de72d307ef173114bb39473124ba13e9fc4914",
+    "content_sha256": "c986c21255596751ebbd4c2897959fc1f90e959775ed7f67f41cd4572f4b54aa",
+    "vault_match": true
+  },
+  {
+    "task": "t2_kepler_verlet",
+    "timestamp": "2026-12-28T08:08:49Z",
+    "role": "LLM_1",
+    "source": "truncation",
+    "block_hash": "7bae2f90f4cf38aa1f507b8bd93cb68ebd3459cdb525e27b04cbd995d562abbf",
+    "content_sha256": "5b1df1b11cd33a7188b53f7a887df98541f7c013f5f025a680b9ae6bb5b61ea1",
+    "vault_match": false
+  },
+  {
+    "task": "t2_kepler_verlet",
+    "timestamp": "2026-12-28T08:08:53Z",
+    "role": "LLM_1",
+    "source": "terminal",
+    "block_hash": "340cbdfd86075cec82cef4b038e89609941120fd77d3bc8dd014056d42fe8f57",
+    "content_sha256": "55df7f0a09815b5a9649baaa25490f515427ea732cba867a0ee098e77df9288b",
+    "vault_match": true
+  },
+  {
+    "task": "t2_kepler_verlet",
+    "timestamp": "2026-12-28T08:09:22Z",
+    "role": "LLM_1",
+    "source": "tool",
+    "block_hash": "37417df95575d8e52dd497dcf7d883ee6ac716137e31803daf8d86d8526cf693",
+    "content_sha256": "d906d363ecf5360c389245d38ce5ec8829a051d073940229e5f95a7896f84a54",
+    "vault_match": true
+  },
+  {
+    "task": "t2_kepler_verlet",
+    "timestamp": "2026-12-28T08:10:24Z",
+    "role": "LLM_2",
+    "source": "council",
+    "block_hash": "2ec4e7d8143098dcaf888c385d13e552d118368c8bca53bc0bf2acc8c7aaae89",
+    "content_sha256": "62a25436e85c74c4464046cd17fb47f98af082d7b1b8f072418abcb3ae9b2b5c",
+    "vault_match": true
+  },
+  {
+    "task": "t2_kepler_verlet",
+    "timestamp": "2026-12-28T08:12:21Z",
+    "role": "LLM_1",
+    "source": "council",
+    "block_hash": "b26fbd180b386f9d2cfce526184b7f1a455fccdcfdfbd8426d9ca3b40e6ccd84",
+    "content_sha256": "de947c67313afd79c9493fa6cb82633e94a18e2cefeae60dd35d1b0c48efe8e3",
+    "vault_match": true
+  },
+  {
+    "task": "t2_kepler_verlet",
+    "timestamp": "2026-12-28T08:13:32Z",
+    "role": "LLM_1",
+    "source": "truncation",
+    "block_hash": "58aa210f275082620bcb6f217a314c6b5a9a02aa65f1c80ded14bb7feda69953",
+    "content_sha256": "b5b90ae74fd8b5bb37716bc9a2703e923a0bc2798079a61617945d211771758c",
+    "vault_match": true
+  },
+  {
+    "task": "t2_kepler_verlet",
+    "timestamp": "2026-12-28T08:13:35Z",
+    "role": "LLM_1",
+    "source": "terminal",
+    "block_hash": "6989921b85c7c0578c5a9f50e9de4b33e0add416702a02e429e8e9f781aacf59",
+    "content_sha256": "97115fc1329023c912c6a4458a960abda9d873389d108fc5ef6b7922a53017be",
+    "vault_match": true
+  },
+  {
+    "task": "t2_kepler_verlet",
+    "timestamp": "2026-12-28T08:13:46Z",
+    "role": "LLM_1",
+    "source": "json",
+    "block_hash": "dfa098fcf1b423bc577d2d25906ade375c0f1e69ffd9347e9a497c45d58291a7",
+    "content_sha256": "04089172920cf48f335264603797bcd93a406f37aec180e0df2dd399835f9e5c",
+    "vault_match": true
+  },
+  {
+    "task": "t2_kepler_verlet",
+    "timestamp": "2026-12-28T08:13:50Z",
+    "role": "LLM_1",
+    "source": "loop",
+    "block_hash": "27ed8a1533fa28f259a4ed2aa795a2a028035629e0fe3380b08658db59caf207",
+    "content_sha256": "5ae22bc5f52104bbeacc456e10fc9ba90c81d2f931fcd51135039d5836bf534b",
+    "vault_match": true
+  },
+  {
+    "task": "t2_kepler_verlet",
+    "timestamp": "2026-12-28T08:13:50Z",
+    "role": "LLM_1",
+    "source": "step",
+    "block_hash": "6e48326b114a23cf8529aedcc39d3caa69ab74cdbc7452c53fc2ea20e52d2b74",
+    "content_sha256": "c7103cc7c18793baad3aead5f4801773b8833df48ad91e8625ee6de7951b2a76",
+    "vault_match": true
+  },
+  {
+    "task": "t3_qr_eigen",
+    "timestamp": "2026-12-28T08:14:29Z",
+    "role": "LLM_1",
+    "source": "gate",
+    "block_hash": "d4e723f7fac6b7718de105e7f765581b80d8b165cda4ff9073c72e4c0ad39c03",
+    "content_sha256": "96c5e84469a5de29c3c1fc3f6fe5e1cff02fa4d77073d62070a650db68e5ced1",
+    "vault_match": true
+  },
+  {
+    "task": "t3_qr_eigen",
+    "timestamp": "2026-12-28T08:14:54Z",
+    "role": "LLM_1",
+    "source": "gate",
+    "block_hash": "14ae46d99dd1aa197356bd141de487c04caed7c773d2eb6a328b9fa54517fa45",
+    "content_sha256": "87c04be6a82f8c75fb3fb07b63313d0a0fb6b135a34cd83669685d309c1169b0",
+    "vault_match": true
+  },
+  {
+    "task": "t3_qr_eigen",
+    "timestamp": "2026-12-28T08:15:39Z",
+    "role": "LLM_1",
+    "source": "council",
+    "block_hash": "3078119d51209bfb3297961010b3466904a2cdd462fd1015878cc784124ef6b2",
+    "content_sha256": "31655fbcca9a1446cfff449e644dccc24a86a81031cbf0523b0b7711b35fbb5d",
+    "vault_match": false
+  },
+  {
+    "task": "t3_qr_eigen",
+    "timestamp": "2026-12-28T08:15:39Z",
+    "role": "LLM_1",
+    "source": "council",
+    "block_hash": "7b7a390c1c6a977b10f32d3ed6913a474db8f2de9bce33afc81c76d03d8f7e33",
+    "content_sha256": "7db9d7fa1baf49093163a55e5750b854c8267c6c88149fb4aec500451884bacf",
+    "vault_match": true
+  },
+  {
+    "task": "t3_qr_eigen",
+    "timestamp": "2026-12-28T08:15:49Z",
+    "role": "LLM_2",
+    "source": "council",
+    "block_hash": "604af619aca0ae19fa3cef663490043d3c3776d1148979ebfbcb9801e0385391",
+    "content_sha256": "9f61a5deb8027d32ebe0b5c49928c7cf812349518b73bf326c6ed7684cee8245",
+    "vault_match": true
+  },
+  {
+    "task": "t3_qr_eigen",
+    "timestamp": "2026-12-28T08:17:56Z",
+    "role": "LLM_1",
+    "source": "council",
+    "block_hash": "e4124c89b9a85a9905bcb8cf07b158d5c12e49e796c217141db958ed45852a12",
+    "content_sha256": "dbdfc06867a8c385c4086aa8c42829298daf79739e396711730a104fd571562c",
+    "vault_match": true
+  },
+  {
+    "task": "t3_qr_eigen",
+    "timestamp": "2026-12-28T08:19:51Z",
+    "role": "LLM_1",
+    "source": "gate",
+    "block_hash": "8f93b3f37cb21e030877d2b8a5f7e6da730c969541c38dc87877b52ff218ff82",
+    "content_sha256": "eb297ba700fe36fc682663a3394b30b6cb2446e12cc320c52b78761b3403e102",
+    "vault_match": true
+  },
+  {
+    "task": "t5_fix_rk4_vdp",
+    "timestamp": "2026-12-28T08:54:18Z",
+    "role": "LLM_1",
+    "source": "tool",
+    "block_hash": "0d9cc84c8f899732c34a929c12bdd133278be897a663263ab54dd2dd77936d51",
+    "content_sha256": "2ab0739717fa9f97f8ee76789ea5c9e8ac841d16dc84aa200e6e2f981e58c093",
+    "vault_match": true
+  },
+  {
+    "task": "t5_fix_rk4_vdp",
+    "timestamp": "2026-12-28T08:54:19Z",
+    "role": "LLM_1",
+    "source": "loop",
+    "block_hash": "4569fd5b1b5f488b37f44fef808dc7ecbfca51248d3c07dcbbab83dbd4514040",
+    "content_sha256": "c50b008af1612a48c91bd492e5520f105ba4eece4f9041bacdec03281daeb761",
+    "vault_match": false
+  },
+  {
+    "task": "t5_fix_rk4_vdp",
+    "timestamp": "2026-12-28T08:54:59Z",
+    "role": "LLM_1",
+    "source": "council",
+    "block_hash": "5cdb94b98b0187eb6b9ba3a0e2f8cff4e11fd16648b3e4384253bffdaaa736cc",
+    "content_sha256": "ecdbd8fe090f7b06c0828ef46c79367f7261bc953545ddcac6c8748475f6cdc9",
+    "vault_match": true
+  },
+  {
+    "task": "t5_fix_rk4_vdp",
+    "timestamp": "2026-12-28T08:55:13Z",
+    "role": "LLM_2",
+    "source": "council",
+    "block_hash": "be441e7ef1ffc55174af335392ddca73b4720edc1164cca60a1f1bda6609addb",
+    "content_sha256": "7a589de2cc703c0578c83b054f252c64c67fbd8c5f72daa8b07ea696b3338f6b",
+    "vault_match": true
+  },
+  {
+    "task": "t5_fix_rk4_vdp",
+    "timestamp": "2026-12-28T08:56:22Z",
+    "role": "LLM_1",
+    "source": "loop",
+    "block_hash": "42e55b9c182a5f8495c3125c01302130597422b82689006a671f771866f06e14",
+    "content_sha256": "d84724858c1dcc8cb92503f85e756de0a4d486f91dd958641987d53cfd34da48",
+    "vault_match": false
+  },
+  {
+    "task": "t5_fix_rk4_vdp",
+    "timestamp": "2026-12-28T08:56:29Z",
+    "role": "LLM_1",
+    "source": "tool",
+    "block_hash": "597ab1ef05de628dae8590fe348020d8ca95c2b2f8b21f792cea021c6f3f67b9",
+    "content_sha256": "5a52c83cd4d23affaa740ad292a318aaf4bf96975ebf422e554a6cb0c9543c6b",
+    "vault_match": true
+  },
+  {
+    "task": "t5_fix_rk4_vdp",
+    "timestamp": "2026-12-28T08:56:36Z",
+    "role": "LLM_1",
+    "source": "introspection",
+    "block_hash": "bda591c200f2e07becd91927619f79c3738af048a4b641ee7b13fca77f8a106f",
+    "content_sha256": "1a49d4ea2f8e8b3e3a61e7a603c7e46d5a0dbea8804ea7349b5a6277272b68ca",
+    "vault_match": true
+  },
+  {
+    "task": "t5_fix_rk4_vdp",
+    "timestamp": "2026-12-28T08:56:39Z",
+    "role": "LLM_1",
+    "source": "loop",
+    "block_hash": "9e65b2a148707df61b1e0b6bd84947e0fa7d86287c3bd9e1e6635f1bc63b4d7b",
+    "content_sha256": "75734956e983db0f323c9c9436bd35571ff692f6ae3c99427873bd9f6ccb66fe",
+    "vault_match": false
+  },
+  {
+    "task": "t5_fix_rk4_vdp",
+    "timestamp": "2026-12-28T08:56:50Z",
+    "role": "LLM_1",
+    "source": "introspection",
+    "block_hash": "c94d354408ba77a05af2ab38cec6196f9fd5cfc23e1c773bd659f20a289fa4c2",
+    "content_sha256": "b3a300aedc183824b92a5ea73a259d324e3d66e24e27b946029fe956858f3403",
+    "vault_match": true
+  },
+  {
+    "task": "t5_fix_rk4_vdp",
+    "timestamp": "2026-12-28T08:56:52Z",
+    "role": "LLM_1",
+    "source": "loop",
+    "block_hash": "d77e0caab6ecf1532681d54f1f091dcc64e0d231f7dce03d11b21de610a1d6e9",
+    "content_sha256": "ff852a4cc47c2a794e82b81390f12d2c83b3e903845dade485088d1e3105f3aa",
+    "vault_match": true
+  },
+  {
+    "task": "t5_fix_rk4_vdp",
+    "timestamp": "2026-12-28T08:56:52Z",
+    "role": "LLM_1",
+    "source": "step",
+    "block_hash": "019f5dd0d8bb0356590215d7b7eabac7b062a30457efd54222bfc726c74f3904",
+    "content_sha256": "f0fda4f6fb48170b863c3b028121a06f83b8c157f8989a38faa0db43e3a0caba",
+    "vault_match": true
+  },
+  {
+    "task": "t6_fix_boris_lorentz",
+    "timestamp": "2026-12-28T08:56:56Z",
+    "role": "LLM_1",
+    "source": "loop",
+    "block_hash": "c62e0c7a0617eba43c9ae4c070c080f5a06e711d8dacac1d0dcc2d05c9f907f3",
+    "content_sha256": "ba96b6c8ded0d8706284fdfd6efcda83958a30ca913a65780ad804047e8c3159",
+    "vault_match": false
+  },
+  {
+    "task": "t6_fix_boris_lorentz",
+    "timestamp": "2026-12-28T08:57:37Z",
+    "role": "LLM_1",
+    "source": "tool",
+    "block_hash": "6efe9a3a42683c071b7d3913b3680b21b818c0cd842901c5d741237b2ff3712c",
+    "content_sha256": "1f1a560f03c965e1c1f71b757af11c6356e5990a0ac15b13a6043088125ad8b3",
+    "vault_match": true
+  },
+  {
+    "task": "t6_fix_boris_lorentz",
+    "timestamp": "2026-12-28T08:57:39Z",
+    "role": "LLM_1",
+    "source": "loop",
+    "block_hash": "b9e479d6ca29c7f0ca3071c97f0a1b917867c4e1eab58ffd712da0a216215e71",
+    "content_sha256": "ea5f2780069a3882f0c966628921f54932d77449428295522821db8677a5dbb7",
+    "vault_match": true
+  },
+  {
+    "task": "t6_fix_boris_lorentz",
+    "timestamp": "2026-12-28T08:57:39Z",
+    "role": "LLM_1",
+    "source": "step",
+    "block_hash": "99d5cb8efbd7a28b2ccd200a318d6472aafb267c7c5f272311944f96171ea255",
+    "content_sha256": "1164f5e991f215fc1bc413dc719c71b675d61f8bdd91e7b604c40eb58ef10f27",
+    "vault_match": true
+  },
+  {
+    "task": "t6_fix_boris_lorentz",
+    "timestamp": "2026-12-28T08:57:59Z",
+    "role": "LLM_2",
+    "source": "council",
+    "block_hash": "fbefbcfa830cfbff328be96798761c78474fa364cba086d5a5cbf577d38b3963",
+    "content_sha256": "6953b76d1677305efe211dee94d07427abf0aa93a99342db44390cbc151db580",
+    "vault_match": true
+  },
+  {
+    "task": "t6_fix_boris_lorentz",
+    "timestamp": "2026-12-28T08:59:34Z",
+    "role": "LLM_1",
+    "source": "council",
+    "block_hash": "d4cba4550669493ba82d1e060568fa3595b3cd6f9e744f84ad1d1ed7019fcee7",
+    "content_sha256": "8575f46b7dcc73e2ed98df7a2d7d04070f5a9c360474469b9c5418cc99ab8190",
+    "vault_match": true
+  },
+  {
+    "task": "t7_fix_fft_cooley",
+    "timestamp": "2026-12-28T08:59:38Z",
+    "role": "LLM_1",
+    "source": "loop",
+    "block_hash": "8ea27747c0bd0d99b1854f73c127933df52395b95738c7b4c4ead80a1e4e2ccb",
+    "content_sha256": "9dc625d97167b915c19754760faae1d0dcc57754839f7bd48107bfb3bca4932d",
+    "vault_match": false
+  },
+  {
+    "task": "t7_fix_fft_cooley",
+    "timestamp": "2026-12-28T08:59:41Z",
+    "role": "LLM_1",
+    "source": "tool",
+    "block_hash": "71756bb16721f74d521fbb91cb07facde4a395eac0cdc07de0151fcb705e201e",
+    "content_sha256": "97f7a6a99b2edf6dbe5bcd59a87a3224b2aa9d1f2a9d485ea42e94deb7900288",
+    "vault_match": true
+  },
+  {
+    "task": "t7_fix_fft_cooley",
+    "timestamp": "2026-12-28T08:59:43Z",
+    "role": "LLM_1",
+    "source": "loop",
+    "block_hash": "3c54f72ef9f1146bc1e837f7a31fcaf94a53052cf9056102f44a137bda05c8e6",
+    "content_sha256": "c327ddde469d2eee653e523863f2983f03d1b36f4cddd532e1c2d227c0baaa3c",
+    "vault_match": true
+  },
+  {
+    "task": "t7_fix_fft_cooley",
+    "timestamp": "2026-12-28T08:59:43Z",
+    "role": "LLM_1",
+    "source": "step",
+    "block_hash": "6a2dc844e2f68c082b2a8e7b6bb96b2aed80c610d286f6571e2379cf4836ccdb",
+    "content_sha256": "1bb5dc80f6d04aa78d21b794016a01824ee0de731370e347f10cabc9aa2d6877",
+    "vault_match": true
+  },
+  {
+    "task": "t7_fix_fft_cooley",
+    "timestamp": "2026-12-28T09:00:23Z",
+    "role": "LLM_1",
+    "source": "council",
+    "block_hash": "3fff0ad176e0f31b2a3140787ed6148a7bbfa179eb96528c7a3a92e0aaf3fb3b",
+    "content_sha256": "d406e72fbceb8be90a1ad274bb3406b2b91409bcbe0e360bcfe6193216f09f25",
+    "vault_match": true
+  },
+  {
+    "task": "t7_fix_fft_cooley",
+    "timestamp": "2026-12-28T09:00:27Z",
+    "role": "LLM_2",
+    "source": "council",
+    "block_hash": "613574c45f22b779391991026ae517dcd71df4983636db3020bcb9fe88f9e0ec",
+    "content_sha256": "022baff828e313ad30f95a614c57d2b96579dd8b2c8e86021aebd91ab1f6797a",
+    "vault_match": true
+  },
+  {
+    "task": "t8_fix_double_pendulum",
+    "timestamp": "2026-12-28T09:01:43Z",
+    "role": "LLM_1",
+    "source": "tool",
+    "block_hash": "5eaf4dcb5fdac40475f5d3d33dbd41648a5db3720af0a744aba562d1c0845bd0",
+    "content_sha256": "01c1de3d86da7577ffe270a0260bb4067f2b8eeddbc0a3a1bbcc6d95a9106ab5",
+    "vault_match": true
+  },
+  {
+    "task": "t8_fix_double_pendulum",
+    "timestamp": "2026-12-28T09:01:44Z",
+    "role": "LLM_1",
+    "source": "loop",
+    "block_hash": "f52d47baac867309e6eca6798b123abfeed940ddc781f3f8d968fe7b9e7ab15d",
+    "content_sha256": "b01cae936bcf30c1e4c6dab3b82d01070c6ac95e5fcb1ef9e2e945ddb5824f16",
+    "vault_match": false
+  },
+  {
+    "task": "t8_fix_double_pendulum",
+    "timestamp": "2026-12-28T09:01:47Z",
+    "role": "LLM_1",
+    "source": "tool",
+    "block_hash": "0ce9b3573a66a3117f417e72090a418196f3bf459351513a338e8ebfb8ae0d57",
+    "content_sha256": "a34bb4987d8bcf048603357a1816c22e92fd4a113a44e7e8be05d4a7e25bcdc9",
+    "vault_match": true
+  },
+  {
+    "task": "t8_fix_double_pendulum",
+    "timestamp": "2026-12-28T09:01:55Z",
+    "role": "LLM_1",
+    "source": "council",
+    "block_hash": "fb24cf87d797d0483bff2cd0342c08640a8f20373172d49bbc122ff5b106a4a9",
+    "content_sha256": "8903458c4ca64b179da634c763495ea8287c85498c1b9e47d38cd08bea1d3cbd",
+    "vault_match": true
+  },
+  {
+    "task": "t8_fix_double_pendulum",
+    "timestamp": "2026-12-28T09:02:00Z",
+    "role": "LLM_2",
+    "source": "council",
+    "block_hash": "12dc9dbb0eee20444e21ea0712326d9d3737f836afc4ad4ca79c6695ca3f24b4",
+    "content_sha256": "9d07189c3c3754061acd66b9a4b6fbe4d167884b6dcc7504610991d33a2fe0f4",
+    "vault_match": true
+  },
+  {
+    "task": "t8_fix_double_pendulum",
+    "timestamp": "2026-12-28T09:02:42Z",
+    "role": "LLM_1",
+    "source": "loop",
+    "block_hash": "67ccf4f36c13eb686319f2e28348e21a552212e561edea24eae70f524a5ca4a0",
+    "content_sha256": "50e7678fc6405d9aa7b1ad3687c0a0a56dd923dd682e4e8db9c2cda175a43705",
+    "vault_match": true
+  },
+  {
+    "task": "t8_fix_double_pendulum",
+    "timestamp": "2026-12-28T09:02:42Z",
+    "role": "LLM_1",
+    "source": "step",
+    "block_hash": "0266a1ff41a80cc53bad9e2a62e5a4dc332263250049eeaca74bfb673308ed7e",
+    "content_sha256": "6978ef031b2510a84e609c7540264bef7b20e1902604facffaa1a2833f243a5b",
+    "vault_match": true
+  }
+]

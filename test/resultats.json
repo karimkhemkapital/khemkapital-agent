@@ -1,0 +1,3124 @@
+[
+  {
+    "task": "t1_heat_cn",
+    "utc": "2026-12-28T10:09:28.086667+00:00",
+    "seconds": 60.564229200004775,
+    "success": true,
+    "calls": [
+      {
+        "role": "LLM_1",
+        "seconds": 33.44993259999319,
+        "input": 196,
+        "output": 178,
+        "cached": 373,
+        "mode": "swiftlean_graph_neuron_attention",
+        "captured": true,
+        "replayed": 177,
+        "loaded": [
+          "LLM_1"
+        ],
+        "allocated_MiB": 1897.21,
+        "reserved_MiB": 1994.0,
+        "neurons": {
+          "execution_mode": "auto",
+          "sparse_layers": 0,
+          "total_layers": 26,
+          "top_mass": null,
+          "teal_sparsity": 0.0,
+          "active_neurons": 239616,
+          "resident_neurons": 239616,
+          "active_neuron_fraction": 1.0,
+          "executed_flops_ratio": 1.0,
+          "sparse_nf4_bytes": 0
+        },
+        "answer_sha256": "73ad973d6da237a397e9f2033843a44e4754a1d0756adad4f8e1c4f430a0e749"
+      },
+      {
+        "role": "LLM_1",
+        "seconds": 3.5832200000004377,
+        "input": 150,
+        "output": 117,
+        "cached": 266,
+        "mode": "swiftlean_graph_neuron_attention",
+        "captured": true,
+        "replayed": 116,
+        "loaded": [
+          "LLM_1"
+        ],
+        "allocated_MiB": 1897.21,
+        "reserved_MiB": 2072.0,
+        "neurons": {
+          "execution_mode": "auto",
+          "sparse_layers": 0,
+          "total_layers": 26,
+          "top_mass": null,
+          "teal_sparsity": 0.0,
+          "active_neurons": 239616,
+          "resident_neurons": 239616,
+          "active_neuron_fraction": 1.0,
+          "executed_flops_ratio": 1.0,
+          "sparse_nf4_bytes": 0
+        },
+        "answer_sha256": "748e4368d4bc81f43fe467c7400708e7152cb60263747f057b51329c129168de"
+      },
+      {
+        "role": "LLM_1",
+        "seconds": 4.830530700004601,
+        "input": 143,
+        "output": 167,
+        "cached": 309,
+        "mode": "swiftlean_graph_neuron_attention",
+        "captured": true,
+        "replayed": 166,
+        "loaded": [
+          "LLM_1"
+        ],
+        "allocated_MiB": 1897.21,
+        "reserved_MiB": 2072.0,
+        "neurons": {
+          "execution_mode": "auto",
+          "sparse_layers": 0,
+          "total_layers": 26,
+          "top_mass": null,
+          "teal_sparsity": 0.0,
+          "active_neurons": 239616,
+          "resident_neurons": 239616,
+          "active_neuron_fraction": 1.0,
+          "executed_flops_ratio": 1.0,
+          "sparse_nf4_bytes": 0
+        },
+        "answer_sha256": "1972853c90e6b678a0dfe867110d91a0869a317c8db61d3433c023d82351b2ea"
+      },
+      {
+        "role": "LLM_1",
+        "seconds": 3.217124700000568,
+        "input": 123,
+        "output": 109,
+        "cached": 231,
+        "mode": "swiftlean_graph_neuron_attention",
+        "captured": true,
+        "replayed": 108,
+        "loaded": [
+          "LLM_1"
+        ],
+        "allocated_MiB": 1897.21,
+        "reserved_MiB": 2072.0,
+        "neurons": {
+          "execution_mode": "auto",
+          "sparse_layers": 0,
+          "total_layers": 26,
+          "top_mass": null,
+          "teal_sparsity": 0.0,
+          "active_neurons": 239616,
+          "resident_neurons": 239616,
+          "active_neuron_fraction": 1.0,
+          "executed_flops_ratio": 1.0,
+          "sparse_nf4_bytes": 0
+        },
+        "answer_sha256": "34d3702f5d15199a8a3da8029459a60e79fa8df3663fb5de684ddd38039393e6"
+      },
+      {
+        "role": "LLM_2",
+        "seconds": 13.286904900000081,
+        "input": 224,
+        "output": 1,
+        "cached": 0,
+        "mode": "constrained_exact_choice",
+        "captured": false,
+        "replayed": 0,
+        "loaded": [
+          "LLM_1",
+          "LLM_2"
+        ],
+        "allocated_MiB": 2094.35,
+        "reserved_MiB": 3008.0,
+        "neurons": null,
+        "answer_sha256": "2f9acb02faa121bb2a3621951f57b4c690655337edee2e5ac350be2b3be88ea8"
+      }
+    ],
+    "peak_allocated_MiB": 2754.14,
+    "peak_reserved_MiB": 3008.0,
+    "introspection": {
+      "contract": {
+        "contrat": "6acea01ae347",
+        "obligatoires": [
+          "assertions",
+          "inspection",
+          "tests"
+        ],
+        "observes": [
+          "assertions",
+          "inspection",
+          "tests"
+        ],
+        "manquants": [],
+        "articles": [],
+        "cibles": [
+          "heat_cn",
+          "test_heat_cn"
+        ],
+        "calcul": null,
+        "revision": 2
+      },
+      "counts": {
+        "turn": 1,
+        "before": 8,
+        "outcome": 8,
+        "iteration": 5,
+        "answer": 1
+      },
+      "timeline": [
+        {
+          "at": 1798452568.190958,
+          "kind": "turn"
+        },
+        {
+          "at": 1798452568.2368116,
+          "kind": "before",
+          "tool": "list_files"
+        },
+        {
+          "at": 1798452568.2513793,
+          "kind": "outcome",
+          "tool": "list_files",
+          "status": "observed",
+          "result_hash": "c5d593beb4fa6eb6a809782a"
+        },
+        {
+          "at": 1798452568.2665806,
+          "kind": "iteration",
+          "state": "S0"
+        },
+        {
+          "at": 1798452601.7403424,
+          "kind": "iteration",
+          "state": "S0"
+        },
+        {
+          "at": 1798452605.3462176,
+          "kind": "iteration",
+          "state": "S0"
+        },
+        {
+          "at": 1798452610.1971507,
+          "kind": "iteration",
+          "state": "S0"
+        },
+        {
+          "at": 1798452613.4706018,
+          "kind": "before",
+          "tool": "search_files"
+        },
+        {
+          "at": 1798452613.495844,
+          "kind": "outcome",
+          "tool": "search_files",
+          "status": "observed",
+          "result_hash": "3f4e66570694ad84eeb18ce6"
+        },
+        {
+          "at": 1798452613.5839365,
+          "kind": "before",
+          "tool": "search_files"
+        },
+        {
+          "at": 1798452613.6086228,
+          "kind": "outcome",
+          "tool": "search_files",
+          "status": "observed",
+          "result_hash": "56602b854d8609beaca122ce"
+        },
+        {
+          "at": 1798452613.7043345,
+          "kind": "before",
+          "tool": "read_file"
+        },
+        {
+          "at": 1798452613.7220957,
+          "kind": "outcome",
+          "tool": "read_file",
+          "status": "observed",
+          "result_hash": "a1ef1c58037d8775bcc10934"
+        },
+        {
+          "at": 1798452613.7526045,
+          "kind": "before",
+          "tool": "read_file"
+        },
+        {
+          "at": 1798452613.7717643,
+          "kind": "outcome",
+          "tool": "read_file",
+          "status": "observed",
+          "result_hash": "4752bb50b98cbfb496ac316e"
+        },
+        {
+          "at": 1798452613.8095958,
+          "kind": "before",
+          "tool": "terminal"
+        },
+        {
+          "at": 1798452614.1799247,
+          "kind": "outcome",
+          "tool": "terminal",
+          "status": "observed",
+          "result_hash": "1c363305811f0c69abd1cc43"
+        },
+        {
+          "at": 1798452614.217884,
+          "kind": "before",
+          "tool": "terminal"
+        },
+        {
+          "at": 1798452614.5704904,
+          "kind": "outcome",
+          "tool": "terminal",
+          "status": "observed",
+          "result_hash": "f9691709813513048ba580a2"
+        },
+        {
+          "at": 1798452614.997168,
+          "kind": "iteration",
+          "state": "S1"
+        },
+        {
+          "at": 1798452628.4190779,
+          "kind": "before",
+          "tool": "search_files"
+        },
+        {
+          "at": 1798452628.4827616,
+          "kind": "outcome",
+          "tool": "search_files",
+          "status": "observed",
+          "result_hash": "ca2e82bae089053c6dc9def7"
+        },
+        {
+          "at": 1798452628.6341925,
+          "kind": "answer",
+          "state": "S1",
+          "digest": "d5a441dffd31b5974b7e71f9"
+        }
+      ]
+    },
+    "tests": [
+      [
+        "test_1 (test_heat_cn.NumericalTests.test_1) ... ok",
+        "test_2 (test_heat_cn.NumericalTests.test_2) ... ok",
+        "",
+        "----------------------------------------------------------------------",
+        "Ran 2 tests in 0.003s",
+        "",
+        "OK"
+      ]
+    ],
+    "chain": {
+      "head": "6646b09dc1123b430e7fe18e70caad570c659984456b50abb74dfa5a600074a3",
+      "blocks": 17,
+      "types": {
+        "genesis": 1,
+        "r_plus": 10,
+        "blueprint": 2,
+        "implemented": 2,
+        "verified": 2
+      }
+    },
+    "files": {
+      "heat_cn.py": {
+        "sha256": "0a67eb3765b835982aed0c335f6ece96614628b5964599d088cbd2249380fdf9",
+        "verified": true,
+        "same_as_previous": true
+      },
+      "test_heat_cn.py": {
+        "sha256": "b470a73d2f755024b475245fc27d2ae68af2e43ba5b23bb7ef1f5ece481a197a",
+        "verified": true,
+        "same_as_previous": true
+      }
+    },
+    "measurements": {
+      "max_errors": [
+        9.898977652700314e-05,
+        0.00012245509894848183,
+        0.0
+      ]
+    },
+    "review": "PASS",
+    "probes": [],
+    "changes": [],
+    "open_checklist": [],
+    "stop": "final",
+    "prompt_sha256": [
+      "c1c7a46feeaffd5bc8383d86d2bc51eea617228c7950e0a9ca697b929fc06176",
+      "e800b144732d425e9c678a03e0513c005f48ee5afe9f290f8ab2262c7b8e37ba",
+      "d0205db22f8de166928ca3b2920ef9dc41f8683b95adc6214d7a938332b68a98",
+      "db2d621ad94fa7482bcf9d6a4c0353ab78f342d0080aa95632c352d343895c49",
+      "a2456892b9122f634007ae1b7d274e27baf384ad9319d7b8a8c3dacc19c85be7"
+    ],
+    "input": 836,
+    "output": 572,
+    "cached": 1179,
+    "agent_seconds": 58.36771289999888
+  },
+  {
+    "task": "t2_kepler_verlet",
+    "utc": "2026-12-28T10:10:28.654245+00:00",
+    "seconds": 17.5662450000018,
+    "success": true,
+    "calls": [
+      {
+        "role": "LLM_1",
+        "seconds": 4.9316333000024315,
+        "input": 93,
+        "output": 76,
+        "cached": 168,
+        "mode": "swiftlean_graph_neuron_attention",
+        "captured": true,
+        "replayed": 75,
+        "loaded": [
+          "LLM_1",
+          "LLM_2"
+        ],
+        "allocated_MiB": 2094.35,
+        "reserved_MiB": 3008.0,
+        "neurons": {
+          "execution_mode": "auto",
+          "sparse_layers": 0,
+          "total_layers": 26,
+          "top_mass": null,
+          "teal_sparsity": 0.0,
+          "active_neurons": 239616,
+          "resident_neurons": 239616,
+          "active_neuron_fraction": 1.0,
+          "executed_flops_ratio": 1.0,
+          "sparse_nf4_bytes": 0
+        },
+        "answer_sha256": "22e1ea165d621934e96c34824fcb25efb658f22667f8cb2b30cb0318705b6c32"
+      },
+      {
+        "role": "LLM_1",
+        "seconds": 4.496971600005054,
+        "input": 161,
+        "output": 151,
+        "cached": 311,
+        "mode": "swiftlean_graph_neuron_attention",
+        "captured": true,
+        "replayed": 150,
+        "loaded": [
+          "LLM_1",
+          "LLM_2"
+        ],
+        "allocated_MiB": 2094.35,
+        "reserved_MiB": 3008.0,
+        "neurons": {
+          "execution_mode": "auto",
+          "sparse_layers": 0,
+          "total_layers": 26,
+          "top_mass": null,
+          "teal_sparsity": 0.0,
+          "active_neurons": 239616,
+          "resident_neurons": 239616,
+          "active_neuron_fraction": 1.0,
+          "executed_flops_ratio": 1.0,
+          "sparse_nf4_bytes": 0
+        },
+        "answer_sha256": "f71ca777562619f003cf65d6aa7234955e0fc17adfcf159140b354e2d3a1ad02"
+      },
+      {
+        "role": "LLM_1",
+        "seconds": 2.470267100005003,
+        "input": 131,
+        "output": 79,
+        "cached": 209,
+        "mode": "swiftlean_graph_neuron_attention",
+        "captured": true,
+        "replayed": 78,
+        "loaded": [
+          "LLM_1",
+          "LLM_2"
+        ],
+        "allocated_MiB": 2094.35,
+        "reserved_MiB": 3008.0,
+        "neurons": {
+          "execution_mode": "auto",
+          "sparse_layers": 0,
+          "total_layers": 26,
+          "top_mass": null,
+          "teal_sparsity": 0.0,
+          "active_neurons": 239616,
+          "resident_neurons": 239616,
+          "active_neuron_fraction": 1.0,
+          "executed_flops_ratio": 1.0,
+          "sparse_nf4_bytes": 0
+        },
+        "answer_sha256": "d44d37570bafbffe7aed1ec15acc4a1fa7f8e257e154a89ec38c2edbe24e2875"
+      },
+      {
+        "role": "LLM_1",
+        "seconds": 2.3022383999996237,
+        "input": 128,
+        "output": 74,
+        "cached": 201,
+        "mode": "swiftlean_graph_neuron_attention",
+        "captured": true,
+        "replayed": 73,
+        "loaded": [
+          "LLM_1",
+          "LLM_2"
+        ],
+        "allocated_MiB": 2094.35,
+        "reserved_MiB": 3008.0,
+        "neurons": {
+          "execution_mode": "auto",
+          "sparse_layers": 0,
+          "total_layers": 26,
+          "top_mass": null,
+          "teal_sparsity": 0.0,
+          "active_neurons": 239616,
+          "resident_neurons": 239616,
+          "active_neuron_fraction": 1.0,
+          "executed_flops_ratio": 1.0,
+          "sparse_nf4_bytes": 0
+        },
+        "answer_sha256": "86127b16a6824ae2af947a141d346bf381ee032fb4ff87c91416949e8795a26e"
+      },
+      {
+        "role": "LLM_2",
+        "seconds": 1.1356991000066046,
+        "input": 281,
+        "output": 1,
+        "cached": 0,
+        "mode": "constrained_exact_choice",
+        "captured": false,
+        "replayed": 0,
+        "loaded": [
+          "LLM_1",
+          "LLM_2"
+        ],
+        "allocated_MiB": 2094.35,
+        "reserved_MiB": 3090.0,
+        "neurons": null,
+        "answer_sha256": "2f9acb02faa121bb2a3621951f57b4c690655337edee2e5ac350be2b3be88ea8"
+      }
+    ],
+    "peak_allocated_MiB": 2771.79,
+    "peak_reserved_MiB": 3090.0,
+    "introspection": {
+      "contract": {
+        "contrat": "fe781b42d0af",
+        "obligatoires": [
+          "assertions",
+          "inspection",
+          "tests"
+        ],
+        "observes": [
+          "assertions",
+          "inspection",
+          "tests"
+        ],
+        "manquants": [],
+        "articles": [],
+        "cibles": [
+          "kepler_verlet",
+          "test_kepler_verlet"
+        ],
+        "calcul": null,
+        "revision": 2
+      },
+      "counts": {
+        "turn": 1,
+        "before": 8,
+        "outcome": 8,
+        "iteration": 5,
+        "answer": 1
+      },
+      "timeline": [
+        {
+          "at": 1798452628.7596343,
+          "kind": "turn"
+        },
+        {
+          "at": 1798452628.808962,
+          "kind": "before",
+          "tool": "list_files"
+        },
+        {
+          "at": 1798452628.8196924,
+          "kind": "outcome",
+          "tool": "list_files",
+          "status": "observed",
+          "result_hash": "c5d593beb4fa6eb6a809782a"
+        },
+        {
+          "at": 1798452628.839129,
+          "kind": "iteration",
+          "state": "S0"
+        },
+        {
+          "at": 1798452633.7969363,
+          "kind": "iteration",
+          "state": "S0"
+        },
+        {
+          "at": 1798452638.319541,
+          "kind": "iteration",
+          "state": "S0"
+        },
+        {
+          "at": 1798452640.8139105,
+          "kind": "iteration",
+          "state": "S0"
+        },
+        {
+          "at": 1798452643.1804538,
+          "kind": "before",
+          "tool": "search_files"
+        },
+        {
+          "at": 1798452643.2041955,
+          "kind": "outcome",
+          "tool": "search_files",
+          "status": "observed",
+          "result_hash": "49bde577ec4b36e439fb200b"
+        },
+        {
+          "at": 1798452643.3139265,
+          "kind": "before",
+          "tool": "search_files"
+        },
+        {
+          "at": 1798452643.341099,
+          "kind": "outcome",
+          "tool": "search_files",
+          "status": "observed",
+          "result_hash": "b2e0eb1ebe030266285db676"
+        },
+        {
+          "at": 1798452643.440682,
+          "kind": "before",
+          "tool": "read_file"
+        },
+        {
+          "at": 1798452643.4593942,
+          "kind": "outcome",
+          "tool": "read_file",
+          "status": "observed",
+          "result_hash": "f57e68e07ea7f9921a86622c"
+        },
+        {
+          "at": 1798452643.4866405,
+          "kind": "before",
+          "tool": "read_file"
+        },
+        {
+          "at": 1798452643.5067387,
+          "kind": "outcome",
+          "tool": "read_file",
+          "status": "observed",
+          "result_hash": "531a94ad82c2146b23608936"
+        },
+        {
+          "at": 1798452643.5450726,
+          "kind": "before",
+          "tool": "terminal"
+        },
+        {
+          "at": 1798452643.9457767,
+          "kind": "outcome",
+          "tool": "terminal",
+          "status": "observed",
+          "result_hash": "59a8db6b29959643067112b1"
+        },
+        {
+          "at": 1798452643.9826639,
+          "kind": "before",
+          "tool": "terminal"
+        },
+        {
+          "at": 1798452644.3728716,
+          "kind": "outcome",
+          "tool": "terminal",
+          "status": "observed",
+          "result_hash": "a6bb03e943eeeeadb07631fb"
+        },
+        {
+          "at": 1798452644.7832406,
+          "kind": "iteration",
+          "state": "S1"
+        },
+        {
+          "at": 1798452646.0099168,
+          "kind": "before",
+          "tool": "search_files"
+        },
+        {
+          "at": 1798452646.0519757,
+          "kind": "outcome",
+          "tool": "search_files",
+          "status": "observed",
+          "result_hash": "ed6638ea0ec5f20028ea3895"
+        },
+        {
+          "at": 1798452646.2088733,
+          "kind": "answer",
+          "state": "S1",
+          "digest": "7383038f047e694c34c362e7"
+        }
+      ]
+    },
+    "tests": [
+      [
+        "test_1 (test_kepler_verlet.NumericalTests.test_1) ... ok",
+        "test_2 (test_kepler_verlet.NumericalTests.test_2) ... ok",
+        "",
+        "----------------------------------------------------------------------",
+        "Ran 2 tests in 0.007s",
+        "",
+        "OK"
+      ]
+    ],
+    "chain": {
+      "head": "65759c239d080e0515ec2fe268c6fd2c3154636041893da14c5b8c017f4e01da",
+      "blocks": 17,
+      "types": {
+        "genesis": 1,
+        "r_plus": 10,
+        "blueprint": 2,
+        "implemented": 2,
+        "verified": 2
+      }
+    },
+    "files": {
+      "kepler_verlet.py": {
+        "sha256": "147998b717c31151d7fe5a27da78270bf51204ffea52aad06c0cce20a8f080b9",
+        "verified": true,
+        "same_as_previous": true
+      },
+      "test_kepler_verlet.py": {
+        "sha256": "7de32fec08d3283c634723aa049a8e0d1f03da274fce19b5baa8f9c5c36b41a5",
+        "verified": true,
+        "same_as_previous": true
+      }
+    },
+    "measurements": {
+      "peak_energy": 8.527251996345364e-06,
+      "peak_angular_momentum": 8.215650382226158e-15
+    },
+    "review": "PASS",
+    "probes": [],
+    "changes": [],
+    "open_checklist": [],
+    "stop": "final",
+    "prompt_sha256": [
+      "c69dd7a2a7c99ba1ce20d7c6f163497e545a4dacf0332c247bf35293fe7b2d54",
+      "55e3edb7f424b350ba52051eb7e9a8ad5f888bfb9c166ed50a390c34eb279a71",
+      "d4821f9424300e5fbcf96b2aff9c122487fa663b17e36844a1582921ac1009e3",
+      "c7fa1e28bb868be353d4279361eeeef7dddb592e2d8038f4f167f68b84986d2e",
+      "d724166cf26665397349c8f73c0508c58dcb87eb81f9d5e9e1382a8d3ef77846"
+    ],
+    "input": 794,
+    "output": 381,
+    "cached": 889,
+    "agent_seconds": 15.336809500018717
+  },
+  {
+    "task": "t3_qr_eigen",
+    "utc": "2026-12-28T10:10:46.219561+00:00",
+    "seconds": 40.02156660000037,
+    "success": true,
+    "calls": [
+      {
+        "role": "LLM_1",
+        "seconds": 2.781629900004191,
+        "input": 64,
+        "output": 80,
+        "cached": 143,
+        "mode": "swiftlean_graph_neuron_attention",
+        "captured": true,
+        "replayed": 79,
+        "loaded": [
+          "LLM_1",
+          "LLM_2"
+        ],
+        "allocated_MiB": 2094.35,
+        "reserved_MiB": 3090.0,
+        "neurons": {
+          "execution_mode": "auto",
+          "sparse_layers": 0,
+          "total_layers": 26,
+          "top_mass": null,
+          "teal_sparsity": 0.0,
+          "active_neurons": 239616,
+          "resident_neurons": 239616,
+          "active_neuron_fraction": 1.0,
+          "executed_flops_ratio": 1.0,
+          "sparse_nf4_bytes": 0
+        },
+        "answer_sha256": "60b083e197527275bc3956e48da5a3d629340499eefeda32f41e94c61f1c17be"
+      },
+      {
+        "role": "LLM_1",
+        "seconds": 1.1885202999983449,
+        "input": 55,
+        "output": 32,
+        "cached": 86,
+        "mode": "swiftlean_graph_neuron_attention",
+        "captured": true,
+        "replayed": 31,
+        "loaded": [
+          "LLM_1",
+          "LLM_2"
+        ],
+        "allocated_MiB": 2094.35,
+        "reserved_MiB": 3090.0,
+        "neurons": {
+          "execution_mode": "auto",
+          "sparse_layers": 0,
+          "total_layers": 26,
+          "top_mass": null,
+          "teal_sparsity": 0.0,
+          "active_neurons": 239616,
+          "resident_neurons": 239616,
+          "active_neuron_fraction": 1.0,
+          "executed_flops_ratio": 1.0,
+          "sparse_nf4_bytes": 0
+        },
+        "answer_sha256": "8d25474d258148ca612de2fee8d65cb60c878167de570d9eb1883ebef9221816"
+      },
+      {
+        "role": "LLM_1",
+        "seconds": 4.47820170000341,
+        "input": 153,
+        "output": 147,
+        "cached": 299,
+        "mode": "swiftlean_graph_neuron_attention",
+        "captured": true,
+        "replayed": 146,
+        "loaded": [
+          "LLM_1",
+          "LLM_2"
+        ],
+        "allocated_MiB": 2094.35,
+        "reserved_MiB": 3090.0,
+        "neurons": {
+          "execution_mode": "auto",
+          "sparse_layers": 0,
+          "total_layers": 26,
+          "top_mass": null,
+          "teal_sparsity": 0.0,
+          "active_neurons": 239616,
+          "resident_neurons": 239616,
+          "active_neuron_fraction": 1.0,
+          "executed_flops_ratio": 1.0,
+          "sparse_nf4_bytes": 0
+        },
+        "answer_sha256": "0a93066f1a980565df4fd27760240f7064e756767701a49b81f433a7ae5e7b78"
+      },
+      {
+        "role": "LLM_1",
+        "seconds": 2.2971936000030837,
+        "input": 119,
+        "output": 74,
+        "cached": 192,
+        "mode": "swiftlean_graph_neuron_attention",
+        "captured": true,
+        "replayed": 73,
+        "loaded": [
+          "LLM_1",
+          "LLM_2"
+        ],
+        "allocated_MiB": 2094.35,
+        "reserved_MiB": 3090.0,
+        "neurons": {
+          "execution_mode": "auto",
+          "sparse_layers": 0,
+          "total_layers": 26,
+          "top_mass": null,
+          "teal_sparsity": 0.0,
+          "active_neurons": 239616,
+          "resident_neurons": 239616,
+          "active_neuron_fraction": 1.0,
+          "executed_flops_ratio": 1.0,
+          "sparse_nf4_bytes": 0
+        },
+        "answer_sha256": "471d8eac053cca00add1ef7c167ed55c46a63d0c0a193121b24771e17d2306ce"
+      },
+      {
+        "role": "LLM_1",
+        "seconds": 3.5094325999962166,
+        "input": 135,
+        "output": 118,
+        "cached": 252,
+        "mode": "swiftlean_graph_neuron_attention",
+        "captured": true,
+        "replayed": 117,
+        "loaded": [
+          "LLM_1",
+          "LLM_2"
+        ],
+        "allocated_MiB": 2094.35,
+        "reserved_MiB": 3090.0,
+        "neurons": {
+          "execution_mode": "auto",
+          "sparse_layers": 0,
+          "total_layers": 26,
+          "top_mass": null,
+          "teal_sparsity": 0.0,
+          "active_neurons": 239616,
+          "resident_neurons": 239616,
+          "active_neuron_fraction": 1.0,
+          "executed_flops_ratio": 1.0,
+          "sparse_nf4_bytes": 0
+        },
+        "answer_sha256": "e83d1751ab890b19f030bb8c978108764f97566026b882dbc518b5d87249d310"
+      },
+      {
+        "role": "LLM_1",
+        "seconds": 4.169490299995232,
+        "input": 145,
+        "output": 142,
+        "cached": 286,
+        "mode": "swiftlean_graph_neuron_attention",
+        "captured": true,
+        "replayed": 141,
+        "loaded": [
+          "LLM_1",
+          "LLM_2"
+        ],
+        "allocated_MiB": 2094.35,
+        "reserved_MiB": 3090.0,
+        "neurons": {
+          "execution_mode": "auto",
+          "sparse_layers": 0,
+          "total_layers": 26,
+          "top_mass": null,
+          "teal_sparsity": 0.0,
+          "active_neurons": 239616,
+          "resident_neurons": 239616,
+          "active_neuron_fraction": 1.0,
+          "executed_flops_ratio": 1.0,
+          "sparse_nf4_bytes": 0
+        },
+        "answer_sha256": "e0d2c53dc3e6ff647700de0c518700cb8bc6e0779edee550283deee758883f5c"
+      },
+      {
+        "role": "LLM_1",
+        "seconds": 5.0720235999979195,
+        "input": 147,
+        "output": 174,
+        "cached": 320,
+        "mode": "swiftlean_graph_neuron_attention",
+        "captured": true,
+        "replayed": 173,
+        "loaded": [
+          "LLM_1",
+          "LLM_2"
+        ],
+        "allocated_MiB": 2094.35,
+        "reserved_MiB": 3090.0,
+        "neurons": {
+          "execution_mode": "auto",
+          "sparse_layers": 0,
+          "total_layers": 26,
+          "top_mass": null,
+          "teal_sparsity": 0.0,
+          "active_neurons": 239616,
+          "resident_neurons": 239616,
+          "active_neuron_fraction": 1.0,
+          "executed_flops_ratio": 1.0,
+          "sparse_nf4_bytes": 0
+        },
+        "answer_sha256": "66bd58608ddd23472f30b027d93a4c46feda3d59719528b71793099ed43d49a6"
+      },
+      {
+        "role": "LLM_1",
+        "seconds": 7.140523999994912,
+        "input": 181,
+        "output": 205,
+        "cached": 385,
+        "mode": "swiftlean_graph_neuron_attention",
+        "captured": true,
+        "replayed": 204,
+        "loaded": [
+          "LLM_1",
+          "LLM_2"
+        ],
+        "allocated_MiB": 2146.36,
+        "reserved_MiB": 2208.0,
+        "neurons": {
+          "execution_mode": "auto",
+          "sparse_layers": 0,
+          "total_layers": 26,
+          "top_mass": null,
+          "teal_sparsity": 0.0,
+          "active_neurons": 239616,
+          "resident_neurons": 239616,
+          "active_neuron_fraction": 1.0,
+          "executed_flops_ratio": 1.0,
+          "sparse_nf4_bytes": 0
+        },
+        "answer_sha256": "bb877198630da838102687465e36546f143defef6c690679c8f5eb0e0f7622d6"
+      },
+      {
+        "role": "LLM_1",
+        "seconds": 6.061262199997145,
+        "input": 159,
+        "output": 198,
+        "cached": 356,
+        "mode": "swiftlean_graph_neuron_attention",
+        "captured": true,
+        "replayed": 197,
+        "loaded": [
+          "LLM_1",
+          "LLM_2"
+        ],
+        "allocated_MiB": 2146.36,
+        "reserved_MiB": 2290.0,
+        "neurons": {
+          "execution_mode": "auto",
+          "sparse_layers": 0,
+          "total_layers": 26,
+          "top_mass": null,
+          "teal_sparsity": 0.0,
+          "active_neurons": 239616,
+          "resident_neurons": 239616,
+          "active_neuron_fraction": 1.0,
+          "executed_flops_ratio": 1.0,
+          "sparse_nf4_bytes": 0
+        },
+        "answer_sha256": "89f745eb36d28f9d43a88604a5a63e36019e04766d5c90ea443849e7b1120765"
+      },
+      {
+        "role": "LLM_2",
+        "seconds": 0.9829259999969508,
+        "input": 191,
+        "output": 1,
+        "cached": 0,
+        "mode": "constrained_exact_choice",
+        "captured": false,
+        "replayed": 0,
+        "loaded": [
+          "LLM_1",
+          "LLM_2"
+        ],
+        "allocated_MiB": 2146.36,
+        "reserved_MiB": 2950.0,
+        "neurons": null,
+        "answer_sha256": "2f9acb02faa121bb2a3621951f57b4c690655337edee2e5ac350be2b3be88ea8"
+      }
+    ],
+    "peak_allocated_MiB": 2797.11,
+    "peak_reserved_MiB": 3090.0,
+    "introspection": {
+      "contract": {
+        "contrat": "cf11711e47ff",
+        "obligatoires": [
+          "assertions",
+          "inspection",
+          "tests"
+        ],
+        "observes": [
+          "assertions",
+          "inspection",
+          "tests"
+        ],
+        "manquants": [],
+        "articles": [],
+        "cibles": [
+          "qr_eigen",
+          "test_qr_eigen"
+        ],
+        "calcul": null,
+        "revision": 2
+      },
+      "counts": {
+        "turn": 1,
+        "before": 8,
+        "outcome": 8,
+        "iteration": 10,
+        "answer": 1
+      },
+      "timeline": [
+        {
+          "at": 1798452646.333232,
+          "kind": "turn"
+        },
+        {
+          "at": 1798452646.3833983,
+          "kind": "before",
+          "tool": "list_files"
+        },
+        {
+          "at": 1798452646.3941662,
+          "kind": "outcome",
+          "tool": "list_files",
+          "status": "observed",
+          "result_hash": "c5d593beb4fa6eb6a809782a"
+        },
+        {
+          "at": 1798452646.4123497,
+          "kind": "iteration",
+          "state": "S0"
+        },
+        {
+          "at": 1798452649.2168264,
+          "kind": "iteration",
+          "state": "S0"
+        },
+        {
+          "at": 1798452650.4285996,
+          "kind": "iteration",
+          "state": "S0"
+        },
+        {
+          "at": 1798452654.9293513,
+          "kind": "iteration",
+          "state": "S0"
+        },
+        {
+          "at": 1798452657.2513077,
+          "kind": "iteration",
+          "state": "S0"
+        },
+        {
+          "at": 1798452660.7910812,
+          "kind": "iteration",
+          "state": "S0"
+        },
+        {
+          "at": 1798452664.9811554,
+          "kind": "iteration",
+          "state": "S0"
+        },
+        {
+          "at": 1798452670.0785859,
+          "kind": "iteration",
+          "state": "S0"
+        },
+        {
+          "at": 1798452677.2418041,
+          "kind": "iteration",
+          "state": "S0"
+        },
+        {
+          "at": 1798452683.383312,
+          "kind": "before",
+          "tool": "search_files"
+        },
+        {
+          "at": 1798452683.408285,
+          "kind": "outcome",
+          "tool": "search_files",
+          "status": "observed",
+          "result_hash": "974872a6e1d94dc4091b45c8"
+        },
+        {
+          "at": 1798452683.502562,
+          "kind": "before",
+          "tool": "search_files"
+        },
+        {
+          "at": 1798452683.516316,
+          "kind": "outcome",
+          "tool": "search_files",
+          "status": "observed",
+          "result_hash": "02b2714d6b7edd5ad5d1c6a1"
+        },
+        {
+          "at": 1798452683.6083875,
+          "kind": "before",
+          "tool": "read_file"
+        },
+        {
+          "at": 1798452683.6268718,
+          "kind": "outcome",
+          "tool": "read_file",
+          "status": "observed",
+          "result_hash": "06488a19e3874abe14a90a34"
+        },
+        {
+          "at": 1798452683.6580973,
+          "kind": "before",
+          "tool": "read_file"
+        },
+        {
+          "at": 1798452683.6774652,
+          "kind": "outcome",
+          "tool": "read_file",
+          "status": "observed",
+          "result_hash": "cf3edce209415ef1a588613e"
+        },
+        {
+          "at": 1798452683.714175,
+          "kind": "before",
+          "tool": "terminal"
+        },
+        {
+          "at": 1798452684.1091263,
+          "kind": "outcome",
+          "tool": "terminal",
+          "status": "observed",
+          "result_hash": "b357538e897da884bb92ffa3"
+        },
+        {
+          "at": 1798452684.1462395,
+          "kind": "before",
+          "tool": "terminal"
+        },
+        {
+          "at": 1798452684.5164359,
+          "kind": "outcome",
+          "tool": "terminal",
+          "status": "observed",
+          "result_hash": "5fbbb59fbd5d27cee83e1478"
+        },
+        {
+          "at": 1798452684.9491787,
+          "kind": "iteration",
+          "state": "S1"
+        },
+        {
+          "at": 1798452686.0204885,
+          "kind": "before",
+          "tool": "search_files"
+        },
+        {
+          "at": 1798452686.0735135,
+          "kind": "outcome",
+          "tool": "search_files",
+          "status": "observed",
+          "result_hash": "455b00bcedc759a8e7b0800b"
+        },
+        {
+          "at": 1798452686.2330265,
+          "kind": "answer",
+          "state": "S1",
+          "digest": "b74965ca0b107261153e0a02"
+        }
+      ]
+    },
+    "tests": [
+      [
+        "test_1 (test_qr_eigen.NumericalTests.test_1) ... ok",
+        "test_2 (test_qr_eigen.NumericalTests.test_2) ... ok",
+        "",
+        "----------------------------------------------------------------------",
+        "Ran 2 tests in 0.005s",
+        "",
+        "OK"
+      ]
+    ],
+    "chain": {
+      "head": "95f4a38cbbabebb1127cf860cdc62cc8fcb042739f38e808ee70fd38d89d003b",
+      "blocks": 22,
+      "types": {
+        "genesis": 1,
+        "r_plus": 15,
+        "blueprint": 2,
+        "implemented": 2,
+        "verified": 2
+      }
+    },
+    "files": {
+      "qr_eigen.py": {
+        "sha256": "5002f8a8f969c790b3178f480f189929cf877f6eeb84d839d12f51db09b6f6d7",
+        "verified": true,
+        "same_as_previous": true
+      },
+      "test_qr_eigen.py": {
+        "sha256": "48b0e6ee11cedbd912b595f9d25b90c8bb01e20dae884f732b235e4fda9a9046",
+        "verified": true,
+        "same_as_previous": true
+      }
+    },
+    "measurements": {
+      "max_eigen_error": 4.618527782440651e-14
+    },
+    "review": "PASS",
+    "probes": [],
+    "changes": [
+      {
+        "recombined": "reflector"
+      },
+      {
+        "recombined": "qr_eigenvalues"
+      }
+    ],
+    "open_checklist": [],
+    "stop": "final",
+    "prompt_sha256": [
+      "9a2cb8e0fbb29ff7b26dfb3c943b1816f55e6fc9b548bfa2bfd851824f14c0ed",
+      "daef881acfe8b1db68403f26655a60b1ce117462c4bf8bfb33392a11dc622a18",
+      "e1dbe5d05d3ef62e3df52a0fba9e01cf93c8c4132ba226427126c52225dd6f08",
+      "ca7c786a305779ef50f80baadfcb3621cc9eb937ddcfdb3d5ab09dbac0840a65",
+      "e9a7cd5af20d8cb4f4fc4943023425799ced0932afb4960adfdb4efdf9adb957",
+      "9810055000f25ed45c706a63813e017ebfabda2bfa20b48edc74888eb44ce992",
+      "5c147655e5e31b6a37f70d92344729890ab22c6ed3c752fc1633dbc75ee5fcf8",
+      "5e380a29e470b411b8ecd60a2747c03fcc64d16f03d8b5da06853cb226c61d0d",
+      "fb28cabebaaf092a8366e474eab9bf1c5ffb0d512c703282441c288b8d598bd5",
+      "ca1788261f7a17c107ed1579d4fe947713c10fe1380e94c5db242614bd5b63a9"
+    ],
+    "input": 1349,
+    "output": 1171,
+    "cached": 2319,
+    "agent_seconds": 37.681204199987405
+  },
+  {
+    "task": "t4_schrodinger_1d",
+    "utc": "2026-12-28T10:11:26.245591+00:00",
+    "seconds": 20.933322200005932,
+    "success": true,
+    "calls": [
+      {
+        "role": "LLM_1",
+        "seconds": 5.235683400002017,
+        "input": 142,
+        "output": 159,
+        "cached": 300,
+        "mode": "swiftlean_graph_neuron_attention",
+        "captured": true,
+        "replayed": 158,
+        "loaded": [
+          "LLM_1",
+          "LLM_2"
+        ],
+        "allocated_MiB": 2146.36,
+        "reserved_MiB": 2950.0,
+        "neurons": {
+          "execution_mode": "auto",
+          "sparse_layers": 0,
+          "total_layers": 26,
+          "top_mass": null,
+          "teal_sparsity": 0.0,
+          "active_neurons": 239616,
+          "resident_neurons": 239616,
+          "active_neuron_fraction": 1.0,
+          "executed_flops_ratio": 1.0,
+          "sparse_nf4_bytes": 0
+        },
+        "answer_sha256": "f5975bcfc45ae237eac0be175924bda4dee26a6b780642bbcbc9bc620478fd8f"
+      },
+      {
+        "role": "LLM_1",
+        "seconds": 1.2471731999976328,
+        "input": 57,
+        "output": 36,
+        "cached": 92,
+        "mode": "swiftlean_graph_neuron_attention",
+        "captured": true,
+        "replayed": 35,
+        "loaded": [
+          "LLM_1",
+          "LLM_2"
+        ],
+        "allocated_MiB": 2146.36,
+        "reserved_MiB": 2950.0,
+        "neurons": {
+          "execution_mode": "auto",
+          "sparse_layers": 0,
+          "total_layers": 26,
+          "top_mass": null,
+          "teal_sparsity": 0.0,
+          "active_neurons": 239616,
+          "resident_neurons": 239616,
+          "active_neuron_fraction": 1.0,
+          "executed_flops_ratio": 1.0,
+          "sparse_nf4_bytes": 0
+        },
+        "answer_sha256": "1aa7791cd3530d983564195401bf09abce66e21774d546960778ebc87fe51f79"
+      },
+      {
+        "role": "LLM_1",
+        "seconds": 6.992568099994969,
+        "input": 225,
+        "output": 231,
+        "cached": 455,
+        "mode": "swiftlean_graph_neuron_attention",
+        "captured": true,
+        "replayed": 230,
+        "loaded": [
+          "LLM_1",
+          "LLM_2"
+        ],
+        "allocated_MiB": 2146.36,
+        "reserved_MiB": 2950.0,
+        "neurons": {
+          "execution_mode": "auto",
+          "sparse_layers": 0,
+          "total_layers": 26,
+          "top_mass": null,
+          "teal_sparsity": 0.0,
+          "active_neurons": 239616,
+          "resident_neurons": 239616,
+          "active_neuron_fraction": 1.0,
+          "executed_flops_ratio": 1.0,
+          "sparse_nf4_bytes": 0
+        },
+        "answer_sha256": "521c50b5b9c6c8337625879f46e5f7296430c93d9c68b2b789e46f3b0f0f046c"
+      },
+      {
+        "role": "LLM_1",
+        "seconds": 2.5926132000022335,
+        "input": 120,
+        "output": 83,
+        "cached": 202,
+        "mode": "swiftlean_graph_neuron_attention",
+        "captured": true,
+        "replayed": 82,
+        "loaded": [
+          "LLM_1",
+          "LLM_2"
+        ],
+        "allocated_MiB": 2146.36,
+        "reserved_MiB": 2950.0,
+        "neurons": {
+          "execution_mode": "auto",
+          "sparse_layers": 0,
+          "total_layers": 26,
+          "top_mass": null,
+          "teal_sparsity": 0.0,
+          "active_neurons": 239616,
+          "resident_neurons": 239616,
+          "active_neuron_fraction": 1.0,
+          "executed_flops_ratio": 1.0,
+          "sparse_nf4_bytes": 0
+        },
+        "answer_sha256": "4ebffa47bbb4f5158f7e319e854e66ee8f70800dad87044be3ff2c0b683f5fe3"
+      },
+      {
+        "role": "LLM_1",
+        "seconds": 1.5815113999997266,
+        "input": 96,
+        "output": 47,
+        "cached": 142,
+        "mode": "swiftlean_graph_neuron_attention",
+        "captured": true,
+        "replayed": 46,
+        "loaded": [
+          "LLM_1",
+          "LLM_2"
+        ],
+        "allocated_MiB": 2146.36,
+        "reserved_MiB": 2950.0,
+        "neurons": {
+          "execution_mode": "auto",
+          "sparse_layers": 0,
+          "total_layers": 26,
+          "top_mass": null,
+          "teal_sparsity": 0.0,
+          "active_neurons": 239616,
+          "resident_neurons": 239616,
+          "active_neuron_fraction": 1.0,
+          "executed_flops_ratio": 1.0,
+          "sparse_nf4_bytes": 0
+        },
+        "answer_sha256": "99e01be7d28545b98b9d9873e417f318bd8e0c92a46d36ed9c2731efd048b63d"
+      },
+      {
+        "role": "LLM_2",
+        "seconds": 1.0288319000028423,
+        "input": 273,
+        "output": 1,
+        "cached": 0,
+        "mode": "constrained_exact_choice",
+        "captured": false,
+        "replayed": 0,
+        "loaded": [
+          "LLM_1",
+          "LLM_2"
+        ],
+        "allocated_MiB": 2146.36,
+        "reserved_MiB": 3030.0,
+        "neurons": null,
+        "answer_sha256": "2f9acb02faa121bb2a3621951f57b4c690655337edee2e5ac350be2b3be88ea8"
+      }
+    ],
+    "peak_allocated_MiB": 2821.55,
+    "peak_reserved_MiB": 3030.0,
+    "introspection": {
+      "contract": {
+        "contrat": "c6422c9a6bcd",
+        "obligatoires": [
+          "assertions",
+          "inspection",
+          "tests"
+        ],
+        "observes": [
+          "assertions",
+          "inspection",
+          "modification",
+          "tests"
+        ],
+        "manquants": [],
+        "articles": [],
+        "cibles": [
+          "schrodinger_1d",
+          "test_schrodinger_1d"
+        ],
+        "calcul": null,
+        "revision": 4
+      },
+      "counts": {
+        "turn": 1,
+        "before": 10,
+        "outcome": 10,
+        "iteration": 6,
+        "answer": 1
+      },
+      "timeline": [
+        {
+          "at": 1798452686.3592088,
+          "kind": "turn"
+        },
+        {
+          "at": 1798452686.4201806,
+          "kind": "before",
+          "tool": "list_files"
+        },
+        {
+          "at": 1798452686.440958,
+          "kind": "outcome",
+          "tool": "list_files",
+          "status": "observed",
+          "result_hash": "c5d593beb4fa6eb6a809782a"
+        },
+        {
+          "at": 1798452686.4569874,
+          "kind": "iteration",
+          "state": "S0"
+        },
+        {
+          "at": 1798452691.7212749,
+          "kind": "iteration",
+          "state": "S0"
+        },
+        {
+          "at": 1798452692.9897025,
+          "kind": "iteration",
+          "state": "S0"
+        },
+        {
+          "at": 1798452700.0049691,
+          "kind": "iteration",
+          "state": "S0"
+        },
+        {
+          "at": 1798452702.6218073,
+          "kind": "iteration",
+          "state": "S0"
+        },
+        {
+          "at": 1798452704.2525113,
+          "kind": "before",
+          "tool": "search_files"
+        },
+        {
+          "at": 1798452704.279828,
+          "kind": "outcome",
+          "tool": "search_files",
+          "status": "observed",
+          "result_hash": "63f64253ea38e817cef04bf4"
+        },
+        {
+          "at": 1798452704.3251188,
+          "kind": "before",
+          "tool": "write_file"
+        },
+        {
+          "at": 1798452704.342872,
+          "kind": "outcome",
+          "tool": "write_file",
+          "status": "observed",
+          "result_hash": "b2780e3ae956fa906f51e67b"
+        },
+        {
+          "at": 1798452704.4219923,
+          "kind": "before",
+          "tool": "search_files"
+        },
+        {
+          "at": 1798452704.4474225,
+          "kind": "outcome",
+          "tool": "search_files",
+          "status": "observed",
+          "result_hash": "ac76585c5286353e40a5e87f"
+        },
+        {
+          "at": 1798452704.4835033,
+          "kind": "before",
+          "tool": "write_file"
+        },
+        {
+          "at": 1798452704.5012012,
+          "kind": "outcome",
+          "tool": "write_file",
+          "status": "observed",
+          "result_hash": "aec98c0b1286610d89a6a664"
+        },
+        {
+          "at": 1798452704.5759025,
+          "kind": "before",
+          "tool": "read_file"
+        },
+        {
+          "at": 1798452704.5906312,
+          "kind": "outcome",
+          "tool": "read_file",
+          "status": "observed",
+          "result_hash": "e5460bd5e0d227684a330735"
+        },
+        {
+          "at": 1798452704.6235414,
+          "kind": "before",
+          "tool": "read_file"
+        },
+        {
+          "at": 1798452704.6444414,
+          "kind": "outcome",
+          "tool": "read_file",
+          "status": "observed",
+          "result_hash": "820dbd5efbd72ed8a76397c0"
+        },
+        {
+          "at": 1798452704.680644,
+          "kind": "before",
+          "tool": "terminal"
+        },
+        {
+          "at": 1798452705.0238543,
+          "kind": "outcome",
+          "tool": "terminal",
+          "status": "observed",
+          "result_hash": "e80102360efc3ec0f9cd6f15"
+        },
+        {
+          "at": 1798452705.072918,
+          "kind": "before",
+          "tool": "terminal"
+        },
+        {
+          "at": 1798452705.4294121,
+          "kind": "outcome",
+          "tool": "terminal",
+          "status": "observed",
+          "result_hash": "cd453ba7d2b9957ef2559731"
+        },
+        {
+          "at": 1798452705.8326683,
+          "kind": "iteration",
+          "state": "S1"
+        },
+        {
+          "at": 1798452706.9474719,
+          "kind": "before",
+          "tool": "search_files"
+        },
+        {
+          "at": 1798452706.9884768,
+          "kind": "outcome",
+          "tool": "search_files",
+          "status": "observed",
+          "result_hash": "19dc5e472f84c48839921a5f"
+        },
+        {
+          "at": 1798452707.1675858,
+          "kind": "answer",
+          "state": "S1",
+          "digest": "82952aa35ed3eba702b11b37"
+        }
+      ]
+    },
+    "tests": [
+      [
+        "test_1 (test_schrodinger_1d.NumericalTests.test_1) ... ok",
+        "test_2 (test_schrodinger_1d.NumericalTests.test_2) ... ok",
+        "",
+        "----------------------------------------------------------------------",
+        "Ran 2 tests in 0.002s",
+        "",
+        "OK"
+      ]
+    ],
+    "chain": {
+      "head": "09698c140d38f5d10c9881210d7a47ca922a35f88703f4361955983145d2b2f0",
+      "blocks": 18,
+      "types": {
+        "genesis": 1,
+        "r_plus": 11,
+        "blueprint": 2,
+        "implemented": 2,
+        "verified": 2
+      }
+    },
+    "files": {
+      "schrodinger_1d.py": {
+        "sha256": "68764f6f19e1466fdd130d45823c8b325a6d09b25640ec93ccd5565da5566513",
+        "verified": true,
+        "same_as_previous": true
+      },
+      "test_schrodinger_1d.py": {
+        "sha256": "ff83cda4ee9b83c1826ab63355a813265ed95befb1f8eab5531ba35b56d6ee68",
+        "verified": true,
+        "same_as_previous": true
+      }
+    },
+    "measurements": {
+      "discretization_errors": [
+        0.002691546230055908,
+        0.000841245683944003,
+        0.0007407440074608251
+      ]
+    },
+    "review": "PASS",
+    "probes": [],
+    "changes": [],
+    "open_checklist": [],
+    "stop": "final",
+    "prompt_sha256": [
+      "4bf36a096afc8f342009c2ea6f76f223ac5d3d135f760813a4ef9ee287ff9543",
+      "f01865cb9028019b92b35c22b770c458d72f64acff2223d36d95a5c39a2e61bf",
+      "ace13971aa8c9b1a21014aa5a3ac97495e8e1f25170aef61acee6de0cfc718a2",
+      "7f5a6dd9536fda10bd3694d54223ebb651ef9792465b523f765d0dcc90f1f5c4",
+      "1fb71b5007608546ea062b3df157ebf54bd9b879c60f40e49fd7f5737cd6ff5e",
+      "f30dc04191caab4c026eb17518ca7beee85046ce30f8a5de40b71a55984f0492"
+    ],
+    "input": 913,
+    "output": 557,
+    "cached": 1191,
+    "agent_seconds": 18.67838119999942
+  },
+  {
+    "task": "t5_fix_rk4_vdp",
+    "utc": "2026-12-28T10:11:47.181584+00:00",
+    "seconds": 28.646337300000596,
+    "success": true,
+    "calls": [
+      {
+        "role": "LLM_1",
+        "seconds": 4.6847901000001,
+        "input": 147,
+        "output": 140,
+        "cached": 286,
+        "mode": "swiftlean_graph_neuron_attention",
+        "captured": true,
+        "replayed": 139,
+        "loaded": [
+          "LLM_1",
+          "LLM_2"
+        ],
+        "allocated_MiB": 2146.36,
+        "reserved_MiB": 3030.0,
+        "neurons": {
+          "execution_mode": "auto",
+          "sparse_layers": 0,
+          "total_layers": 26,
+          "top_mass": null,
+          "teal_sparsity": 0.0,
+          "active_neurons": 239616,
+          "resident_neurons": 239616,
+          "active_neuron_fraction": 1.0,
+          "executed_flops_ratio": 1.0,
+          "sparse_nf4_bytes": 0
+        },
+        "answer_sha256": "6c9adce451bed54f55a5c83e947389ad12e2e7c8b98e840287b9e8fce944551d"
+      },
+      {
+        "role": "LLM_1",
+        "seconds": 3.4358517000000575,
+        "input": 157,
+        "output": 108,
+        "cached": 264,
+        "mode": "swiftlean_graph_neuron_attention",
+        "captured": true,
+        "replayed": 107,
+        "loaded": [
+          "LLM_1",
+          "LLM_2"
+        ],
+        "allocated_MiB": 2146.36,
+        "reserved_MiB": 3030.0,
+        "neurons": {
+          "execution_mode": "auto",
+          "sparse_layers": 0,
+          "total_layers": 26,
+          "top_mass": null,
+          "teal_sparsity": 0.0,
+          "active_neurons": 239616,
+          "resident_neurons": 239616,
+          "active_neuron_fraction": 1.0,
+          "executed_flops_ratio": 1.0,
+          "sparse_nf4_bytes": 0
+        },
+        "answer_sha256": "3ac6c33bf57f1c920e71878aa1f4e6747a9ef1628843b17f4321bd82c6dc5eea"
+      },
+      {
+        "role": "LLM_1",
+        "seconds": 16.95299729999533,
+        "input": 637,
+        "output": 391,
+        "cached": 1027,
+        "mode": "swiftlean_graph_neuron_attention",
+        "captured": true,
+        "replayed": 390,
+        "loaded": [
+          "LLM_1",
+          "LLM_2"
+        ],
+        "allocated_MiB": 2279.32,
+        "reserved_MiB": 2396.0,
+        "neurons": {
+          "execution_mode": "auto",
+          "sparse_layers": 0,
+          "total_layers": 26,
+          "top_mass": null,
+          "teal_sparsity": 0.0,
+          "active_neurons": 239616,
+          "resident_neurons": 239616,
+          "active_neuron_fraction": 1.0,
+          "executed_flops_ratio": 1.0,
+          "sparse_nf4_bytes": 0
+        },
+        "answer_sha256": "d0311a733db5d4159c1dabce78af55e135a3286bf7eb81123d07531a7bf5139b"
+      },
+      {
+        "role": "LLM_2",
+        "seconds": 1.2098208000024897,
+        "input": 257,
+        "output": 1,
+        "cached": 0,
+        "mode": "constrained_exact_choice",
+        "captured": false,
+        "replayed": 0,
+        "loaded": [
+          "LLM_1",
+          "LLM_2"
+        ],
+        "allocated_MiB": 2279.32,
+        "reserved_MiB": 3130.0,
+        "neurons": null,
+        "answer_sha256": "2f9acb02faa121bb2a3621951f57b4c690655337edee2e5ac350be2b3be88ea8"
+      }
+    ],
+    "peak_allocated_MiB": 2949.05,
+    "peak_reserved_MiB": 3130.0,
+    "introspection": {
+      "contract": {
+        "contrat": "ac8cef64fceb",
+        "obligatoires": [
+          "assertions",
+          "inspection",
+          "modification",
+          "tests"
+        ],
+        "observes": [
+          "assertions",
+          "inspection",
+          "modification",
+          "tests"
+        ],
+        "manquants": [],
+        "articles": [],
+        "cibles": [
+          "test_vdp_rk4",
+          "vdp_rk4"
+        ],
+        "calcul": null,
+        "revision": 4
+      },
+      "counts": {
+        "turn": 1,
+        "before": 10,
+        "outcome": 10,
+        "iteration": 4,
+        "answer": 1
+      },
+      "timeline": [
+        {
+          "at": 1798452707.2808475,
+          "kind": "turn"
+        },
+        {
+          "at": 1798452707.3284495,
+          "kind": "before",
+          "tool": "search_files"
+        },
+        {
+          "at": 1798452707.3765583,
+          "kind": "outcome",
+          "tool": "search_files",
+          "status": "observed",
+          "result_hash": "9a34eea41452318ae264dfef"
+        },
+        {
+          "at": 1798452707.454415,
+          "kind": "before",
+          "tool": "read_file"
+        },
+        {
+          "at": 1798452707.4731731,
+          "kind": "outcome",
+          "tool": "read_file",
+          "status": "observed",
+          "result_hash": "a693b32d8db6c10491a68679"
+        },
+        {
+          "at": 1798452707.4901137,
+          "kind": "iteration",
+          "state": "S0"
+        },
+        {
+          "at": 1798452712.1990108,
+          "kind": "iteration",
+          "state": "S0"
+        },
+        {
+          "at": 1798452715.6594226,
+          "kind": "iteration",
+          "state": "S0"
+        },
+        {
+          "at": 1798452732.6886766,
+          "kind": "before",
+          "tool": "edit_file"
+        },
+        {
+          "at": 1798452732.7054405,
+          "kind": "outcome",
+          "tool": "edit_file",
+          "status": "observed",
+          "result_hash": "7dfe92d4c13c804635caf6e1"
+        },
+        {
+          "at": 1798452732.7850118,
+          "kind": "before",
+          "tool": "search_files"
+        },
+        {
+          "at": 1798452732.806566,
+          "kind": "outcome",
+          "tool": "search_files",
+          "status": "observed",
+          "result_hash": "c868221f420a43f9bb2edd6c"
+        },
+        {
+          "at": 1798452732.8439538,
+          "kind": "before",
+          "tool": "write_file"
+        },
+        {
+          "at": 1798452732.859269,
+          "kind": "outcome",
+          "tool": "write_file",
+          "status": "observed",
+          "result_hash": "c176ec077cd09d3234d13c1e"
+        },
+        {
+          "at": 1798452732.9177973,
+          "kind": "before",
+          "tool": "read_file"
+        },
+        {
+          "at": 1798452732.9364805,
+          "kind": "outcome",
+          "tool": "read_file",
+          "status": "observed",
+          "result_hash": "24387a69dcdd497151589ed5"
+        },
+        {
+          "at": 1798452732.967629,
+          "kind": "before",
+          "tool": "read_file"
+        },
+        {
+          "at": 1798452732.9840584,
+          "kind": "outcome",
+          "tool": "read_file",
+          "status": "observed",
+          "result_hash": "645c30bede551061e7c84b96"
+        },
+        {
+          "at": 1798452733.0244663,
+          "kind": "before",
+          "tool": "terminal"
+        },
+        {
+          "at": 1798452733.4160066,
+          "kind": "outcome",
+          "tool": "terminal",
+          "status": "observed",
+          "result_hash": "0df2a06c6a152227e582dd1f"
+        },
+        {
+          "at": 1798452733.4602253,
+          "kind": "before",
+          "tool": "terminal"
+        },
+        {
+          "at": 1798452733.8608181,
+          "kind": "outcome",
+          "tool": "terminal",
+          "status": "observed",
+          "result_hash": "e6cacf423476f1fb54d2f999"
+        },
+        {
+          "at": 1798452734.3046234,
+          "kind": "iteration",
+          "state": "S1"
+        },
+        {
+          "at": 1798452735.614613,
+          "kind": "before",
+          "tool": "search_files"
+        },
+        {
+          "at": 1798452735.6595445,
+          "kind": "outcome",
+          "tool": "search_files",
+          "status": "observed",
+          "result_hash": "8676c414ff5c44d5d1a74c93"
+        },
+        {
+          "at": 1798452735.816237,
+          "kind": "answer",
+          "state": "S1",
+          "digest": "b890bfd1390663537ee45e25"
+        }
+      ]
+    },
+    "tests": [
+      [
+        "test_1 (test_vdp_rk4.NumericalTests.test_1) ... ok",
+        "test_2 (test_vdp_rk4.NumericalTests.test_2) ... ok",
+        "",
+        "----------------------------------------------------------------------",
+        "Ran 2 tests in 0.020s",
+        "",
+        "OK"
+      ]
+    ],
+    "chain": {
+      "head": "74cb649c7f879e1fcad9006f69ca5587d6f684ff57249ad08023834d697b024f",
+      "blocks": 17,
+      "types": {
+        "genesis": 1,
+        "map": 1,
+        "r_plus": 10,
+        "implemented": 2,
+        "blueprint": 1,
+        "verified": 2
+      }
+    },
+    "files": {
+      "test_vdp_rk4.py": {
+        "sha256": "3c5908cc6de76428eab5406dcfd86f3ad7069eb9a1dabc04cede14a0a84c22db",
+        "verified": true,
+        "same_as_previous": true
+      },
+      "vdp_rk4.py": {
+        "sha256": "c9abe91520f7c0e103c68f22cce05043a9865d87f71b388c24236087a3da7250",
+        "verified": true,
+        "same_as_previous": true
+      }
+    },
+    "measurements": {
+      "period_error": 3.1876973750827884e-09,
+      "extrema": [
+        -2.008619227334258,
+        2.008619136921135
+      ]
+    },
+    "review": "PASS",
+    "probes": [],
+    "changes": [],
+    "open_checklist": [],
+    "stop": "final",
+    "prompt_sha256": [
+      "e67f501ee90b5f089a766ee5f86a4acd9b3119d6f1c61dee3233832bbb8e9f2a",
+      "6550adb3ac87d28db3f79f02cc516858599948347c44ce842258854bb001a3bc",
+      "09781ffa67bc5d7c2715ba0524c94352364d4011e2ed775d72d7930c776f04f9",
+      "7649ebadac31c67aefaa0121da51139020e3101fc96de6dbfa152f8969e2df12"
+    ],
+    "input": 1198,
+    "output": 640,
+    "cached": 1577,
+    "agent_seconds": 26.28345989999798
+  },
+  {
+    "task": "t6_fix_boris_lorentz",
+    "utc": "2026-12-28T10:12:15.829005+00:00",
+    "seconds": 23.32823460000509,
+    "success": true,
+    "calls": [
+      {
+        "role": "LLM_1",
+        "seconds": 9.314608699998644,
+        "input": 307,
+        "output": 241,
+        "cached": 547,
+        "mode": "swiftlean_graph_neuron_attention",
+        "captured": true,
+        "replayed": 240,
+        "loaded": [
+          "LLM_1",
+          "LLM_2"
+        ],
+        "allocated_MiB": 2279.32,
+        "reserved_MiB": 3130.0,
+        "neurons": {
+          "execution_mode": "auto",
+          "sparse_layers": 0,
+          "total_layers": 26,
+          "top_mass": null,
+          "teal_sparsity": 0.0,
+          "active_neurons": 239616,
+          "resident_neurons": 239616,
+          "active_neuron_fraction": 1.0,
+          "executed_flops_ratio": 1.0,
+          "sparse_nf4_bytes": 0
+        },
+        "answer_sha256": "17dd667cc43e17d6950dae49c39adcaf55b08d09d7c75a637b79506bb349945a"
+      },
+      {
+        "role": "LLM_1",
+        "seconds": 4.658212499998626,
+        "input": 131,
+        "output": 125,
+        "cached": 255,
+        "mode": "swiftlean_graph_neuron_attention",
+        "captured": true,
+        "replayed": 124,
+        "loaded": [
+          "LLM_1",
+          "LLM_2"
+        ],
+        "allocated_MiB": 2279.32,
+        "reserved_MiB": 3130.0,
+        "neurons": {
+          "execution_mode": "auto",
+          "sparse_layers": 0,
+          "total_layers": 26,
+          "top_mass": null,
+          "teal_sparsity": 0.0,
+          "active_neurons": 239616,
+          "resident_neurons": 239616,
+          "active_neuron_fraction": 1.0,
+          "executed_flops_ratio": 1.0,
+          "sparse_nf4_bytes": 0
+        },
+        "answer_sha256": "d2d89c97d5a97a7b89b51f25a1b8c1ed0ddaa50daf430e9618df8912e3e30849"
+      },
+      {
+        "role": "LLM_1",
+        "seconds": 4.669772400004149,
+        "input": 152,
+        "output": 125,
+        "cached": 276,
+        "mode": "swiftlean_graph_neuron_attention",
+        "captured": true,
+        "replayed": 124,
+        "loaded": [
+          "LLM_1",
+          "LLM_2"
+        ],
+        "allocated_MiB": 2279.32,
+        "reserved_MiB": 3130.0,
+        "neurons": {
+          "execution_mode": "auto",
+          "sparse_layers": 0,
+          "total_layers": 26,
+          "top_mass": null,
+          "teal_sparsity": 0.0,
+          "active_neurons": 239616,
+          "resident_neurons": 239616,
+          "active_neuron_fraction": 1.0,
+          "executed_flops_ratio": 1.0,
+          "sparse_nf4_bytes": 0
+        },
+        "answer_sha256": "676635c166d3241097a9637356ddc1cf2fc7a3f2d2c5cf4a0f389d66e896f2aa"
+      },
+      {
+        "role": "LLM_2",
+        "seconds": 1.8254821000009542,
+        "input": 219,
+        "output": 1,
+        "cached": 0,
+        "mode": "constrained_exact_choice",
+        "captured": false,
+        "replayed": 0,
+        "loaded": [
+          "LLM_1",
+          "LLM_2"
+        ],
+        "allocated_MiB": 2279.32,
+        "reserved_MiB": 3130.0,
+        "neurons": null,
+        "answer_sha256": "2f9acb02faa121bb2a3621951f57b4c690655337edee2e5ac350be2b3be88ea8"
+      }
+    ],
+    "peak_allocated_MiB": 2937.64,
+    "peak_reserved_MiB": 3130.0,
+    "introspection": {
+      "contract": {
+        "contrat": "6c624ce5953b",
+        "obligatoires": [
+          "assertions",
+          "inspection",
+          "modification",
+          "tests"
+        ],
+        "observes": [
+          "assertions",
+          "inspection",
+          "modification",
+          "tests"
+        ],
+        "manquants": [],
+        "articles": [],
+        "cibles": [
+          "boris",
+          "test_boris"
+        ],
+        "calcul": null,
+        "revision": 4
+      },
+      "counts": {
+        "turn": 1,
+        "before": 10,
+        "outcome": 10,
+        "iteration": 4,
+        "answer": 1
+      },
+      "timeline": [
+        {
+          "at": 1798452735.9267347,
+          "kind": "turn"
+        },
+        {
+          "at": 1798452735.9746654,
+          "kind": "before",
+          "tool": "search_files"
+        },
+        {
+          "at": 1798452736.0048115,
+          "kind": "outcome",
+          "tool": "search_files",
+          "status": "observed",
+          "result_hash": "90504b48a7b0103c4bfd491c"
+        },
+        {
+          "at": 1798452736.0811608,
+          "kind": "before",
+          "tool": "read_file"
+        },
+        {
+          "at": 1798452736.1010506,
+          "kind": "outcome",
+          "tool": "read_file",
+          "status": "observed",
+          "result_hash": "31a0bf899f50e17bb69292c5"
+        },
+        {
+          "at": 1798452736.1212566,
+          "kind": "iteration",
+          "state": "S0"
+        },
+        {
+          "at": 1798452745.457935,
+          "kind": "iteration",
+          "state": "S0"
+        },
+        {
+          "at": 1798452750.1398115,
+          "kind": "iteration",
+          "state": "S0"
+        },
+        {
+          "at": 1798452755.3070953,
+          "kind": "before",
+          "tool": "edit_file"
+        },
+        {
+          "at": 1798452755.3261056,
+          "kind": "outcome",
+          "tool": "edit_file",
+          "status": "observed",
+          "result_hash": "25e04a7fb13bfbfe523c8064"
+        },
+        {
+          "at": 1798452755.4006684,
+          "kind": "before",
+          "tool": "search_files"
+        },
+        {
+          "at": 1798452755.4259574,
+          "kind": "outcome",
+          "tool": "search_files",
+          "status": "observed",
+          "result_hash": "06ea955ec2f1d4aa367acf75"
+        },
+        {
+          "at": 1798452755.4674027,
+          "kind": "before",
+          "tool": "write_file"
+        },
+        {
+          "at": 1798452755.4848378,
+          "kind": "outcome",
+          "tool": "write_file",
+          "status": "observed",
+          "result_hash": "e162ec5748d3736f8ad60ca1"
+        },
+        {
+          "at": 1798452755.5606513,
+          "kind": "before",
+          "tool": "read_file"
+        },
+        {
+          "at": 1798452755.5831504,
+          "kind": "outcome",
+          "tool": "read_file",
+          "status": "observed",
+          "result_hash": "ffab055f646a97207983825f"
+        },
+        {
+          "at": 1798452755.6177533,
+          "kind": "before",
+          "tool": "read_file"
+        },
+        {
+          "at": 1798452755.6395674,
+          "kind": "outcome",
+          "tool": "read_file",
+          "status": "observed",
+          "result_hash": "a96b1789d87058fba2d3f51c"
+        },
+        {
+          "at": 1798452755.6852765,
+          "kind": "before",
+          "tool": "terminal"
+        },
+        {
+          "at": 1798452756.095755,
+          "kind": "outcome",
+          "tool": "terminal",
+          "status": "observed",
+          "result_hash": "51e6bad1782ef6b850783582"
+        },
+        {
+          "at": 1798452756.150067,
+          "kind": "before",
+          "tool": "terminal"
+        },
+        {
+          "at": 1798452756.569127,
+          "kind": "outcome",
+          "tool": "terminal",
+          "status": "observed",
+          "result_hash": "6a689174235fa71976b3a5a2"
+        },
+        {
+          "at": 1798452756.9659538,
+          "kind": "iteration",
+          "state": "S1"
+        },
+        {
+          "at": 1798452758.8793344,
+          "kind": "before",
+          "tool": "search_files"
+        },
+        {
+          "at": 1798452758.9252458,
+          "kind": "outcome",
+          "tool": "search_files",
+          "status": "observed",
+          "result_hash": "e74e39b7b214a7e10b5504eb"
+        },
+        {
+          "at": 1798452759.1413283,
+          "kind": "answer",
+          "state": "S1",
+          "digest": "02912cb4bf0614a9a0ec00b9"
+        }
+      ]
+    },
+    "tests": [
+      [
+        "test_1 (test_boris.NumericalTests.test_1) ... ok",
+        "test_2 (test_boris.NumericalTests.test_2) ... ok",
+        "",
+        "----------------------------------------------------------------------",
+        "Ran 2 tests in 0.012s",
+        "",
+        "OK"
+      ]
+    ],
+    "chain": {
+      "head": "4b53b7ca8b6291d2e2585440bd1d17205c5de0b4cccff67edb3283f3b69e863f",
+      "blocks": 17,
+      "types": {
+        "genesis": 1,
+        "map": 1,
+        "r_plus": 10,
+        "implemented": 2,
+        "blueprint": 1,
+        "verified": 2
+      }
+    },
+    "files": {
+      "boris.py": {
+        "sha256": "006f3e2c8bb41b21289783f3fbfdc8d523c8e858548740b1f42528a2d5de9c5d",
+        "verified": true,
+        "same_as_previous": true
+      },
+      "test_boris.py": {
+        "sha256": "6a8e510d113cd40232cd16f9cc2cff707e5936124df1f0ebe44237dcb163ef03",
+        "verified": true,
+        "same_as_previous": true
+      }
+    },
+    "measurements": {
+      "speed_squared_error": 1.9984014443252818e-15,
+      "drift": [
+        50.273353866980024,
+        0.031008071882906697,
+        0.0
+      ]
+    },
+    "review": "PASS",
+    "probes": [
+      false,
+      true
+    ],
+    "changes": [
+      {
+        "repaired": "boris_step",
+        "assignment": "s"
+      }
+    ],
+    "open_checklist": [],
+    "stop": "final",
+    "prompt_sha256": [
+      "c89a1f9eefaf8fbb03502758452f8b619fdc8eae2c0f208a5f73ee705b73fa4c",
+      "510e8bec8e5054f596d3451938f8c1c144af4fc3c1e956a3a71776d79b4b06a5",
+      "37183d525c4a7f44356851dbe40fc0248976197ac05cc114144f0926e198785c",
+      "256a87c0243f3d6d2b2cd05b31fa02cfa8d1d55c22de370057b0d6664f286ba9"
+    ],
+    "input": 809,
+    "output": 492,
+    "cached": 1078,
+    "agent_seconds": 20.468075700002373
+  },
+  {
+    "task": "t7_fix_fft_cooley",
+    "utc": "2026-12-28T10:12:39.159605+00:00",
+    "seconds": 24.88298890000442,
+    "success": true,
+    "calls": [
+      {
+        "role": "LLM_1",
+        "seconds": 3.4852073000001837,
+        "input": 120,
+        "output": 79,
+        "cached": 198,
+        "mode": "swiftlean_graph_neuron_attention",
+        "captured": true,
+        "replayed": 78,
+        "loaded": [
+          "LLM_1",
+          "LLM_2"
+        ],
+        "allocated_MiB": 2279.32,
+        "reserved_MiB": 3130.0,
+        "neurons": {
+          "execution_mode": "auto",
+          "sparse_layers": 0,
+          "total_layers": 26,
+          "top_mass": null,
+          "teal_sparsity": 0.0,
+          "active_neurons": 239616,
+          "resident_neurons": 239616,
+          "active_neuron_fraction": 1.0,
+          "executed_flops_ratio": 1.0,
+          "sparse_nf4_bytes": 0
+        },
+        "answer_sha256": "d522116ef037ff8d5ed09412e5ece7002d5caa378a115595269cc48c556718b9"
+      },
+      {
+        "role": "LLM_1",
+        "seconds": 3.656814199996006,
+        "input": 113,
+        "output": 98,
+        "cached": 210,
+        "mode": "swiftlean_graph_neuron_attention",
+        "captured": true,
+        "replayed": 97,
+        "loaded": [
+          "LLM_1",
+          "LLM_2"
+        ],
+        "allocated_MiB": 2279.32,
+        "reserved_MiB": 3130.0,
+        "neurons": {
+          "execution_mode": "auto",
+          "sparse_layers": 0,
+          "total_layers": 26,
+          "top_mass": null,
+          "teal_sparsity": 0.0,
+          "active_neurons": 239616,
+          "resident_neurons": 239616,
+          "active_neuron_fraction": 1.0,
+          "executed_flops_ratio": 1.0,
+          "sparse_nf4_bytes": 0
+        },
+        "answer_sha256": "ef82af96979ac571390fcdfa7d35115ca6e18e624998525d0ccf8f34e378cbc1"
+      },
+      {
+        "role": "LLM_1",
+        "seconds": 14.41737650000141,
+        "input": 569,
+        "output": 386,
+        "cached": 954,
+        "mode": "swiftlean_graph_neuron_attention",
+        "captured": true,
+        "replayed": 385,
+        "loaded": [
+          "LLM_1",
+          "LLM_2"
+        ],
+        "allocated_MiB": 2279.32,
+        "reserved_MiB": 2474.0,
+        "neurons": {
+          "execution_mode": "auto",
+          "sparse_layers": 0,
+          "total_layers": 26,
+          "top_mass": null,
+          "teal_sparsity": 0.0,
+          "active_neurons": 239616,
+          "resident_neurons": 239616,
+          "active_neuron_fraction": 1.0,
+          "executed_flops_ratio": 1.0,
+          "sparse_nf4_bytes": 0
+        },
+        "answer_sha256": "ecb0aea9015439d228ab8bce07f856027fd2b98ba6a1c9c7d57e0b845057d0c0"
+      },
+      {
+        "role": "LLM_2",
+        "seconds": 0.9698552000045311,
+        "input": 158,
+        "output": 1,
+        "cached": 0,
+        "mode": "constrained_exact_choice",
+        "captured": false,
+        "replayed": 0,
+        "loaded": [
+          "LLM_1",
+          "LLM_2"
+        ],
+        "allocated_MiB": 2279.32,
+        "reserved_MiB": 3068.0,
+        "neurons": null,
+        "answer_sha256": "2f9acb02faa121bb2a3621951f57b4c690655337edee2e5ac350be2b3be88ea8"
+      }
+    ],
+    "peak_allocated_MiB": 2919.72,
+    "peak_reserved_MiB": 3130.0,
+    "introspection": {
+      "contract": {
+        "contrat": "9008a698c81b",
+        "obligatoires": [
+          "assertions",
+          "inspection",
+          "modification",
+          "tests"
+        ],
+        "observes": [
+          "assertions",
+          "inspection",
+          "modification",
+          "tests"
+        ],
+        "manquants": [],
+        "articles": [],
+        "cibles": [
+          "fft_lib",
+          "test_fft_lib"
+        ],
+        "calcul": null,
+        "revision": 4
+      },
+      "counts": {
+        "turn": 1,
+        "before": 10,
+        "outcome": 10,
+        "iteration": 4,
+        "answer": 1
+      },
+      "timeline": [
+        {
+          "at": 1798452759.2914646,
+          "kind": "turn"
+        },
+        {
+          "at": 1798452759.354289,
+          "kind": "before",
+          "tool": "search_files"
+        },
+        {
+          "at": 1798452759.4138029,
+          "kind": "outcome",
+          "tool": "search_files",
+          "status": "observed",
+          "result_hash": "a830f4cddf74fa47f1cfecfc"
+        },
+        {
+          "at": 1798452759.5118048,
+          "kind": "before",
+          "tool": "read_file"
+        },
+        {
+          "at": 1798452759.529936,
+          "kind": "outcome",
+          "tool": "read_file",
+          "status": "observed",
+          "result_hash": "d03072db7ab0cc19d54ac513"
+        },
+        {
+          "at": 1798452759.5459998,
+          "kind": "iteration",
+          "state": "S0"
+        },
+        {
+          "at": 1798452763.0551915,
+          "kind": "iteration",
+          "state": "S0"
+        },
+        {
+          "at": 1798452766.737372,
+          "kind": "iteration",
+          "state": "S0"
+        },
+        {
+          "at": 1798452781.2221358,
+          "kind": "before",
+          "tool": "edit_file"
+        },
+        {
+          "at": 1798452781.2446187,
+          "kind": "outcome",
+          "tool": "edit_file",
+          "status": "observed",
+          "result_hash": "1d95ba7d7e0ec0e4b6076224"
+        },
+        {
+          "at": 1798452781.3340425,
+          "kind": "before",
+          "tool": "search_files"
+        },
+        {
+          "at": 1798452781.354585,
+          "kind": "outcome",
+          "tool": "search_files",
+          "status": "observed",
+          "result_hash": "c2d56003947752febca06d8b"
+        },
+        {
+          "at": 1798452781.392834,
+          "kind": "before",
+          "tool": "write_file"
+        },
+        {
+          "at": 1798452781.4090524,
+          "kind": "outcome",
+          "tool": "write_file",
+          "status": "observed",
+          "result_hash": "bfeb6e5eb4c185390a9b0d1d"
+        },
+        {
+          "at": 1798452781.4830618,
+          "kind": "before",
+          "tool": "read_file"
+        },
+        {
+          "at": 1798452781.5026736,
+          "kind": "outcome",
+          "tool": "read_file",
+          "status": "observed",
+          "result_hash": "b323008ae65a4b44552b6289"
+        },
+        {
+          "at": 1798452781.5350413,
+          "kind": "before",
+          "tool": "read_file"
+        },
+        {
+          "at": 1798452781.5523202,
+          "kind": "outcome",
+          "tool": "read_file",
+          "status": "observed",
+          "result_hash": "14ae20438d3821a7a7148883"
+        },
+        {
+          "at": 1798452781.581884,
+          "kind": "before",
+          "tool": "terminal"
+        },
+        {
+          "at": 1798452781.949321,
+          "kind": "outcome",
+          "tool": "terminal",
+          "status": "observed",
+          "result_hash": "ff6f82e89af384c1787fff5d"
+        },
+        {
+          "at": 1798452781.98708,
+          "kind": "before",
+          "tool": "terminal"
+        },
+        {
+          "at": 1798452782.3616123,
+          "kind": "outcome",
+          "tool": "terminal",
+          "status": "observed",
+          "result_hash": "66acc1894092378b45f750c5"
+        },
+        {
+          "at": 1798452782.7715166,
+          "kind": "iteration",
+          "state": "S1"
+        },
+        {
+          "at": 1798452783.8269513,
+          "kind": "before",
+          "tool": "search_files"
+        },
+        {
+          "at": 1798452783.8703654,
+          "kind": "outcome",
+          "tool": "search_files",
+          "status": "observed",
+          "result_hash": "c9de7abc26b0efa971a6e2da"
+        },
+        {
+          "at": 1798452784.0282228,
+          "kind": "answer",
+          "state": "S1",
+          "digest": "b9256c4ed592ad0b880012b7"
+        }
+      ]
+    },
+    "tests": [
+      [
+        "test_1 (test_fft_lib.NumericalTests.test_1) ... ok",
+        "test_2 (test_fft_lib.NumericalTests.test_2) ... ok",
+        "",
+        "----------------------------------------------------------------------",
+        "Ran 2 tests in 0.001s",
+        "",
+        "OK"
+      ]
+    ],
+    "chain": {
+      "head": "3bd8ddd0bef97a67baebea2e4724e78a06ed7afe3ef2cbf6b4d943e8d79ea31f",
+      "blocks": 17,
+      "types": {
+        "genesis": 1,
+        "map": 1,
+        "r_plus": 10,
+        "implemented": 2,
+        "blueprint": 1,
+        "verified": 2
+      }
+    },
+    "files": {
+      "fft_lib.py": {
+        "sha256": "15957c739330b4976d03d72f7e0546eea3b3e70e8d5f3d4c1ead1005b085277a",
+        "verified": true,
+        "same_as_previous": true
+      },
+      "test_fft_lib.py": {
+        "sha256": "927757d2b945139b7e13e08da6b5121feb77389d5f214fb6ccdb04d44609010a",
+        "verified": true,
+        "same_as_previous": true
+      }
+    },
+    "measurements": {
+      "peak_dft_error": 6.758098176904187e-13
+    },
+    "review": "PASS",
+    "probes": [],
+    "changes": [],
+    "open_checklist": [],
+    "stop": "final",
+    "prompt_sha256": [
+      "0e4b0e7e55540926b6655082432806fc025ed4a280719ea8f76ac68aef682388",
+      "3162432d622b495102f0964d915432915bba73cd0202a2abfe22f87ce4fc3157",
+      "0d0eac4d245eb0a377742757d02f261ec6c4310142c705797fbcb6c505e8d7d4",
+      "17aaefdc170c15e435ce29015dd50492be738496ecc6ce8ed1a6ea82d74bc97c"
+    ],
+    "input": 960,
+    "output": 564,
+    "cached": 1362,
+    "agent_seconds": 22.52925320000213
+  },
+  {
+    "task": "t8_fix_double_pendulum",
+    "utc": "2026-12-28T10:13:04.044649+00:00",
+    "seconds": 16.74012550000043,
+    "success": true,
+    "calls": [
+      {
+        "role": "LLM_1",
+        "seconds": 6.975609900000563,
+        "input": 211,
+        "output": 178,
+        "cached": 388,
+        "mode": "swiftlean_graph_neuron_attention",
+        "captured": true,
+        "replayed": 177,
+        "loaded": [
+          "LLM_1",
+          "LLM_2"
+        ],
+        "allocated_MiB": 2279.32,
+        "reserved_MiB": 3068.0,
+        "neurons": {
+          "execution_mode": "auto",
+          "sparse_layers": 0,
+          "total_layers": 26,
+          "top_mass": null,
+          "teal_sparsity": 0.0,
+          "active_neurons": 239616,
+          "resident_neurons": 239616,
+          "active_neuron_fraction": 1.0,
+          "executed_flops_ratio": 1.0,
+          "sparse_nf4_bytes": 0
+        },
+        "answer_sha256": "c273bfa50d70ea725550a9406693bbb60c6bafe9565193be890b91e9700723c8"
+      },
+      {
+        "role": "LLM_1",
+        "seconds": 3.4394630000024335,
+        "input": 120,
+        "output": 92,
+        "cached": 211,
+        "mode": "swiftlean_graph_neuron_attention",
+        "captured": true,
+        "replayed": 91,
+        "loaded": [
+          "LLM_1",
+          "LLM_2"
+        ],
+        "allocated_MiB": 2279.32,
+        "reserved_MiB": 3068.0,
+        "neurons": {
+          "execution_mode": "auto",
+          "sparse_layers": 0,
+          "total_layers": 26,
+          "top_mass": null,
+          "teal_sparsity": 0.0,
+          "active_neurons": 239616,
+          "resident_neurons": 239616,
+          "active_neuron_fraction": 1.0,
+          "executed_flops_ratio": 1.0,
+          "sparse_nf4_bytes": 0
+        },
+        "answer_sha256": "e3565845f325ca531d323ff9ca805bb14f07047a49bd3ebe19c5d9360b397cf0"
+      },
+      {
+        "role": "LLM_1",
+        "seconds": 2.042544199997792,
+        "input": 78,
+        "output": 52,
+        "cached": 129,
+        "mode": "swiftlean_graph_neuron_attention",
+        "captured": true,
+        "replayed": 51,
+        "loaded": [
+          "LLM_1",
+          "LLM_2"
+        ],
+        "allocated_MiB": 2279.32,
+        "reserved_MiB": 3068.0,
+        "neurons": {
+          "execution_mode": "auto",
+          "sparse_layers": 0,
+          "total_layers": 26,
+          "top_mass": null,
+          "teal_sparsity": 0.0,
+          "active_neurons": 239616,
+          "resident_neurons": 239616,
+          "active_neuron_fraction": 1.0,
+          "executed_flops_ratio": 1.0,
+          "sparse_nf4_bytes": 0
+        },
+        "answer_sha256": "32296e1408225dd6ead132b11c79df3bfd876f7b74f416e72c29cd4a6fcba0c6"
+      },
+      {
+        "role": "LLM_2",
+        "seconds": 1.1950318000017432,
+        "input": 181,
+        "output": 1,
+        "cached": 0,
+        "mode": "constrained_exact_choice",
+        "captured": false,
+        "replayed": 0,
+        "loaded": [
+          "LLM_1",
+          "LLM_2"
+        ],
+        "allocated_MiB": 2279.32,
+        "reserved_MiB": 3068.0,
+        "neurons": null,
+        "answer_sha256": "2f9acb02faa121bb2a3621951f57b4c690655337edee2e5ac350be2b3be88ea8"
+      }
+    ],
+    "peak_allocated_MiB": 2926.48,
+    "peak_reserved_MiB": 3068.0,
+    "introspection": {
+      "contract": {
+        "contrat": "0da05e2a0659",
+        "obligatoires": [
+          "assertions",
+          "inspection",
+          "modification",
+          "tests"
+        ],
+        "observes": [
+          "assertions",
+          "inspection",
+          "modification",
+          "tests"
+        ],
+        "manquants": [],
+        "articles": [],
+        "cibles": [
+          "pendulum",
+          "test_pendulum"
+        ],
+        "calcul": null,
+        "revision": 4
+      },
+      "counts": {
+        "turn": 1,
+        "before": 10,
+        "outcome": 10,
+        "iteration": 4,
+        "answer": 1
+      },
+      "timeline": [
+        {
+          "at": 1798452784.1437042,
+          "kind": "turn"
+        },
+        {
+          "at": 1798452784.1893332,
+          "kind": "before",
+          "tool": "search_files"
+        },
+        {
+          "at": 1798452784.2479925,
+          "kind": "outcome",
+          "tool": "search_files",
+          "status": "observed",
+          "result_hash": "c3b72ec26c538595464dfb25"
+        },
+        {
+          "at": 1798452784.341331,
+          "kind": "before",
+          "tool": "read_file"
+        },
+        {
+          "at": 1798452784.3642933,
+          "kind": "outcome",
+          "tool": "read_file",
+          "status": "observed",
+          "result_hash": "87295621bf15ce9be4c96fc5"
+        },
+        {
+          "at": 1798452784.3854895,
+          "kind": "iteration",
+          "state": "S0"
+        },
+        {
+          "at": 1798452791.3873324,
+          "kind": "iteration",
+          "state": "S0"
+        },
+        {
+          "at": 1798452794.8495088,
+          "kind": "iteration",
+          "state": "S0"
+        },
+        {
+          "at": 1798452797.7524428,
+          "kind": "before",
+          "tool": "edit_file"
+        },
+        {
+          "at": 1798452797.7645018,
+          "kind": "outcome",
+          "tool": "edit_file",
+          "status": "observed",
+          "result_hash": "e570cec7b76c1fde005b1610"
+        },
+        {
+          "at": 1798452797.8361382,
+          "kind": "before",
+          "tool": "search_files"
+        },
+        {
+          "at": 1798452797.8527496,
+          "kind": "outcome",
+          "tool": "search_files",
+          "status": "observed",
+          "result_hash": "849f7029bc4ee248e06d0096"
+        },
+        {
+          "at": 1798452797.8954287,
+          "kind": "before",
+          "tool": "write_file"
+        },
+        {
+          "at": 1798452797.9134364,
+          "kind": "outcome",
+          "tool": "write_file",
+          "status": "observed",
+          "result_hash": "1eade563e85d5bef38db296f"
+        },
+        {
+          "at": 1798452797.971856,
+          "kind": "before",
+          "tool": "read_file"
+        },
+        {
+          "at": 1798452797.9893897,
+          "kind": "outcome",
+          "tool": "read_file",
+          "status": "observed",
+          "result_hash": "01d06cbc88b9828fefde18e4"
+        },
+        {
+          "at": 1798452798.020438,
+          "kind": "before",
+          "tool": "read_file"
+        },
+        {
+          "at": 1798452798.0404255,
+          "kind": "outcome",
+          "tool": "read_file",
+          "status": "observed",
+          "result_hash": "897b5562a3eddd833cfe14de"
+        },
+        {
+          "at": 1798452798.078652,
+          "kind": "before",
+          "tool": "terminal"
+        },
+        {
+          "at": 1798452798.4510021,
+          "kind": "outcome",
+          "tool": "terminal",
+          "status": "observed",
+          "result_hash": "a87a26b8cf599f72c8911032"
+        },
+        {
+          "at": 1798452798.4940681,
+          "kind": "before",
+          "tool": "terminal"
+        },
+        {
+          "at": 1798452798.8738847,
+          "kind": "outcome",
+          "tool": "terminal",
+          "status": "observed",
+          "result_hash": "a64d1077eecfc761d80ef8a3"
+        },
+        {
+          "at": 1798452799.2900395,
+          "kind": "iteration",
+          "state": "S1"
+        },
+        {
+          "at": 1798452800.579183,
+          "kind": "before",
+          "tool": "search_files"
+        },
+        {
+          "at": 1798452800.6182237,
+          "kind": "outcome",
+          "tool": "search_files",
+          "status": "observed",
+          "result_hash": "30bab8152f1426db44af9623"
+        },
+        {
+          "at": 1798452800.7735658,
+          "kind": "answer",
+          "state": "S1",
+          "digest": "ec9be5caf4e7b289b64bdeb1"
+        }
+      ]
+    },
+    "tests": [
+      [
+        "test_1 (test_pendulum.NumericalTests.test_1) ... ok",
+        "test_2 (test_pendulum.NumericalTests.test_2) ... ok",
+        "",
+        "----------------------------------------------------------------------",
+        "Ran 2 tests in 0.013s",
+        "",
+        "OK"
+      ]
+    ],
+    "chain": {
+      "head": "6204afa2ab0e77f3caa9890a8ed145df240118136198f318ebfe1a5c1cd8534f",
+      "blocks": 17,
+      "types": {
+        "genesis": 1,
+        "map": 1,
+        "r_plus": 10,
+        "implemented": 2,
+        "blueprint": 1,
+        "verified": 2
+      }
+    },
+    "files": {
+      "pendulum.py": {
+        "sha256": "c7021baf5ce8a567e0be5d3df2cfcb0472418e4b5fb4da2338e4868225c2a043",
+        "verified": true,
+        "same_as_previous": true
+      },
+      "test_pendulum.py": {
+        "sha256": "da614a01e05060b3ee2475164074858e01b95645cba2c890748dfbe8cb63b80f",
+        "verified": true,
+        "same_as_previous": true
+      }
+    },
+    "measurements": {
+      "peak_energy_drift": 1.2147954215890877e-06
+    },
+    "review": "PASS",
+    "probes": [
+      false,
+      false,
+      false,
+      true
+    ],
+    "changes": [
+      {
+        "repaired": "derivs",
+        "assignment": "dw2"
+      }
+    ],
+    "open_checklist": [],
+    "stop": "final",
+    "prompt_sha256": [
+      "6948067ee5c489d68ad97b7447029d0dda5da91562bbd9d6667045c5ecdc1001",
+      "1716f8cf0741a2489708af6100df1fc12b6cae7f07b051fa0086780c3a4d535c",
+      "4e5b4ff0c7832ba67f87adb9ce3beb84754ffdcdf6cf7a183a1b09175ed0f476",
+      "040bdc5d5885f4c7cf8d4fabab7768b5878ba0fcfce12dde4d00708f448f0928"
+    ],
+    "input": 590,
+    "output": 323,
+    "cached": 728,
+    "agent_seconds": 13.652648900002532
+  }
+]

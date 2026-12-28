@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "khemkapital-agent"
+version = "0.1.0"
+description = "Generic, low-VRAM local LLM runtime and in-process agent with neuron-level surgery and dynamic KV caching"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.12", "transformers>=5.14,<6"]
+
+[project.optional-dependencies]
+nf4 = ["bitsandbytes>=0.49.2"]
+safetensors = ["safetensors>=0.4"]
+cuda_sparse = ["cupy-cuda12x>=14.0"]
+data = ["openpyxl>=3.1"]
+
+[project.scripts]
+khemkapital-agent = "cli:main"
+
+[tool.setuptools]
+py-modules = ["cli"]
+packages = ["core", "surgery", "agent", "api", "ui", "introspection_180"]
+
+[tool.setuptools.package-data]
+introspection_180 = ["*.json", "*.yaml"]

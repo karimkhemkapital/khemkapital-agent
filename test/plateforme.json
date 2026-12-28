@@ -1,0 +1,324 @@
+{
+  "utc": "2026-12-28T10:07:32.458445+00:00",
+  "system": "Windows",
+  "python": "3.12.10",
+  "versions": {
+    "torch": "2.12.0+cu126",
+    "transformers": "5.14.1",
+    "bitsandbytes": "0.49.2"
+  },
+  "cuda": "12.6",
+  "gpu": "NVIDIA GeForce RTX 2050",
+  "driver": "621.47",
+  "vram_MiB": 4095,
+  "commit": "27007c6c1565ab91bdce8dfdbe2bbbbc92f52125",
+  "roles_sha256": "122e81fc3f3ce897adbc3fcf71bf7fe181494cb3c2ea0bde883a073a7e1c70ee",
+  "test_sha256": "f2eba872a0319c4e7f413f50739b48377ffbd550dae18b2a832bf019f50587e0",
+  "calls": [
+    {
+      "role": "LLM_2",
+      "seconds": 32.15822950000438,
+      "input": 10,
+      "output": 5,
+      "cached": 14,
+      "tokens": [
+        [
+          220,
+          16,
+          11,
+          220,
+          17
+        ]
+      ],
+      "captured": true,
+      "replays": 4,
+      "models_loaded": [
+        "LLM_2"
+      ],
+      "torch_allocated_MiB": 1799.75,
+      "torch_reserved_MiB": 1888.0,
+      "gpu_used_device_wide_MiB": 2737.8
+    },
+    {
+      "role": "LLM_1",
+      "seconds": 18.027098999998998,
+      "input": 22,
+      "output": 5,
+      "cached": 26,
+      "tokens": [
+        [
+          1049,
+          1044,
+          1032,
+          1050,
+          1044
+        ]
+      ],
+      "captured": true,
+      "replays": 4,
+      "models_loaded": [
+        "LLM_1",
+        "LLM_2"
+      ],
+      "torch_allocated_MiB": 2219.08,
+      "torch_reserved_MiB": 2290.0,
+      "gpu_used_device_wide_MiB": 3381.53
+    },
+    {
+      "role": "LLM_2",
+      "seconds": 3.311380499995721,
+      "input": 10,
+      "output": 5,
+      "cached": 14,
+      "tokens": [
+        [
+          220,
+          16,
+          11,
+          220,
+          17
+        ]
+      ],
+      "captured": true,
+      "replays": 4,
+      "models_loaded": [
+        "LLM_1",
+        "LLM_2"
+      ],
+      "torch_allocated_MiB": 2219.08,
+      "torch_reserved_MiB": 2962.0,
+      "gpu_used_device_wide_MiB": 3932.34
+    },
+    {
+      "role": "LLM_1",
+      "seconds": 1.1820493000050192,
+      "input": 22,
+      "output": 5,
+      "cached": 26,
+      "tokens": [
+        [
+          1049,
+          1044,
+          1032,
+          1050,
+          1044
+        ]
+      ],
+      "captured": true,
+      "replays": 4,
+      "models_loaded": [
+        "LLM_1",
+        "LLM_2"
+      ],
+      "torch_allocated_MiB": 2219.08,
+      "torch_reserved_MiB": 2962.0,
+      "gpu_used_device_wide_MiB": 3862.12
+    },
+    {
+      "role": "LLM_2",
+      "seconds": 4.350846100001945,
+      "input": 127,
+      "output": 4,
+      "cached": 131,
+      "tokens": [
+        [
+          504,
+          825,
+          311,
+          5779
+        ]
+      ],
+      "captured": true,
+      "replays": 4,
+      "models_loaded": [
+        "LLM_1",
+        "LLM_2"
+      ],
+      "torch_allocated_MiB": 2220.33,
+      "torch_reserved_MiB": 2314.0,
+      "gpu_used_device_wide_MiB": 3173.8
+    },
+    {
+      "role": "LLM_2",
+      "seconds": 1.0467165000009118,
+      "input": 127,
+      "output": 4,
+      "cached": 130,
+      "tokens": [
+        [
+          504,
+          825,
+          311,
+          5779
+        ]
+      ],
+      "captured": true,
+      "replays": 3,
+      "models_loaded": [
+        "LLM_1",
+        "LLM_2"
+      ],
+      "torch_allocated_MiB": 2220.33,
+      "torch_reserved_MiB": 3036.0,
+      "gpu_used_device_wide_MiB": 3947.79
+    },
+    {
+      "role": "LLM_2",
+      "seconds": 2.003597199996875,
+      "input": 3,
+      "output": 4,
+      "cached": 6,
+      "tokens": [
+        [
+          323,
+          1221,
+          5779,
+          803
+        ]
+      ],
+      "captured": true,
+      "replays": 3,
+      "models_loaded": [
+        "LLM_1",
+        "LLM_2"
+      ],
+      "torch_allocated_MiB": 2248.39,
+      "torch_reserved_MiB": 2340.0,
+      "gpu_used_device_wide_MiB": 3205.8
+    },
+    {
+      "role": "LLM_2",
+      "seconds": 1.7393222999962745,
+      "input": 3,
+      "output": 4,
+      "cached": 6,
+      "tokens": [
+        [
+          323,
+          1221,
+          5779,
+          803
+        ]
+      ],
+      "captured": true,
+      "replays": 3,
+      "models_loaded": [
+        "LLM_1",
+        "LLM_2"
+      ],
+      "torch_allocated_MiB": 2276.46,
+      "torch_reserved_MiB": 2368.0,
+      "gpu_used_device_wide_MiB": 3352.34
+    },
+    {
+      "role": "LLM_2",
+      "seconds": 1.1982194999945932,
+      "input": 3,
+      "output": 4,
+      "cached": 6,
+      "tokens": [
+        [
+          323,
+          1221,
+          5779,
+          803
+        ]
+      ],
+      "captured": true,
+      "replays": 3,
+      "models_loaded": [
+        "LLM_1",
+        "LLM_2"
+      ],
+      "torch_allocated_MiB": 2276.46,
+      "torch_reserved_MiB": 3016.0,
+      "gpu_used_device_wide_MiB": 3969.9
+    },
+    {
+      "role": "LLM_1",
+      "seconds": 0.9925965000002179,
+      "input": 4,
+      "output": 4,
+      "cached": 7,
+      "tokens": [
+        [
+          1294,
+          16382,
+          2100,
+          1049
+        ]
+      ],
+      "captured": true,
+      "replays": 3,
+      "models_loaded": [
+        "LLM_1",
+        "LLM_2"
+      ],
+      "torch_allocated_MiB": 2289.47,
+      "torch_reserved_MiB": 2356.0,
+      "gpu_used_device_wide_MiB": 3344.4
+    }
+  ],
+  "passed": true,
+  "tests": 44,
+  "skipped": 0,
+  "torch_peak_allocated_MiB": 2898.18,
+  "torch_peak_reserved_MiB": 3048.0,
+  "unittest": [
+    "test_alignment_and_schema (test_allocation.AllocationTests.test_alignment_and_schema) ... ok",
+    "test_entropy_and_magnitude (test_allocation.AllocationTests.test_entropy_and_magnitude) ... ok",
+    "test_mass_and_residency (test_allocation.AllocationTests.test_mass_and_residency) ... ok",
+    "test_protected_layout (test_allocation.AllocationTests.test_protected_layout) ... ok",
+    "test_real_store_isolated_and_reversible (test_allocation.AllocationTests.test_real_store_isolated_and_reversible) ... ok",
+    "test_sparse_cluster_matches_dense (test_allocation.AllocationTests.test_sparse_cluster_matches_dense) ... ok",
+    "test_bindings (test_architecture.ArchitectureTests.test_bindings) ... ok",
+    "test_causal_categories (test_architecture.ArchitectureTests.test_causal_categories) ... ok",
+    "test_arithmetic_recovery (test_feedback.FeedbackTests.test_arithmetic_recovery) ... ok",
+    "test_capability_question_skips_tools_and_answers_fast (test_feedback.FeedbackTests.test_capability_question_skips_tools_and_answers_fast) ... ok",
+    "test_control_failure_respects_controller_isolation (test_feedback.FeedbackTests.test_control_failure_respects_controller_isolation) ... ok",
+    "test_corrected_step_keeps_history (test_feedback.FeedbackTests.test_corrected_step_keeps_history) ... ok",
+    "test_council_disagreement (test_feedback.FeedbackTests.test_council_disagreement) ... ok",
+    "test_council_scope_injects_introspection (test_feedback.FeedbackTests.test_council_scope_injects_introspection) ... ok",
+    "test_duplicate_chain_delivery_and_corruption (test_feedback.FeedbackTests.test_duplicate_chain_delivery_and_corruption) ... ok",
+    "test_equation_step_accepts_eval_math_exact_result (test_feedback.FeedbackTests.test_equation_step_accepts_eval_math_exact_result) ... ok",
+    "test_failing_edited_test_records_single_terminal_r_minus (test_feedback.FeedbackTests.test_failing_edited_test_records_single_terminal_r_minus) ... ok",
+    "test_full_pc_path_access_enabled_by_default (test_feedback.FeedbackTests.test_full_pc_path_access_enabled_by_default) ... ok",
+    "test_graph_and_errors (test_feedback.FeedbackTests.test_graph_and_errors) ... ok",
+    "test_harness_records_latency (test_feedback.FeedbackTests.test_harness_records_latency) ... ok",
+    "test_loop_guard_blocks_ab_cycle (test_feedback.FeedbackTests.test_loop_guard_blocks_ab_cycle) ... ok",
+    "test_malformed_json_loop_exits_on_zero_novelty (test_feedback.FeedbackTests.test_malformed_json_loop_exits_on_zero_novelty) ... ok",
+    "test_memory_allocation (test_feedback.FeedbackTests.test_memory_allocation) ... ok",
+    "test_obsidian_without_sqlite (test_feedback.FeedbackTests.test_obsidian_without_sqlite) ... ok",
+    "test_other_role_recovery (test_feedback.FeedbackTests.test_other_role_recovery) ... ok",
+    "test_pending_deliveries (test_feedback.FeedbackTests.test_pending_deliveries) ... ok",
+    "test_python_syntax_verifier_rejects_comment_only (test_feedback.FeedbackTests.test_python_syntax_verifier_rejects_comment_only) ... ok",
+    "test_record_numeric_without_turn_ctx (test_feedback.FeedbackTests.test_record_numeric_without_turn_ctx) ... ok",
+    "test_rejected_text (test_feedback.FeedbackTests.test_rejected_text) ... ok",
+    "test_roundtrip (test_feedback.FeedbackTests.test_roundtrip) ... ok",
+    "test_simple_chat_skips_planner_and_tool_json (test_feedback.FeedbackTests.test_simple_chat_skips_planner_and_tool_json) ... ok",
+    "test_simple_list_restricts_to_readonly_list_tools (test_feedback.FeedbackTests.test_simple_list_restricts_to_readonly_list_tools) ... ok",
+    "test_strict_json_dfa_blocks_triple_quotes_and_adjacent_values (test_feedback.FeedbackTests.test_strict_json_dfa_blocks_triple_quotes_and_adjacent_values) ... ok",
+    "test_terminal_requires_evidence (test_feedback.FeedbackTests.test_terminal_requires_evidence) ... ok",
+    "test_tool_and_verifier (test_feedback.FeedbackTests.test_tool_and_verifier) ... ok",
+    "test_tool_call_dfa_blocks_invalid_keys_and_locks_eos (test_feedback.FeedbackTests.test_tool_call_dfa_blocks_invalid_keys_and_locks_eos) ... ok",
+    "test_alternating_graphs (test_peer_graphs.PeerBudgetTests.test_alternating_graphs) ... LLM_2 [[220, 16, 11, 220, 17]] 1 4 {'execution_mode': 'auto', 'sparse_layers': 0, 'total_layers': 36, 'top_mass': None, 'teal_sparsity': 0.0, 'active_neurons': 283392, 'resident_neurons': 283392, 'active_neuron_fraction': 1.0, 'executed_flops_ratio': 1.0, 'sparse_nf4_bytes': 0}",
+    "LLM_1 [[1049, 1044, 1032, 1050, 1044]] 1 4 {'execution_mode': 'auto', 'sparse_layers': 0, 'total_layers': 26, 'top_mass': None, 'teal_sparsity': 0.0, 'active_neurons': 239616, 'resident_neurons': 239616, 'active_neuron_fraction': 1.0, 'executed_flops_ratio': 1.0, 'sparse_nf4_bytes': 0}",
+    "LLM_2 [[220, 16, 11, 220, 17]] 1 4 {'execution_mode': 'auto', 'sparse_layers': 0, 'total_layers': 36, 'top_mass': None, 'teal_sparsity': 0.0, 'active_neurons': 283392, 'resident_neurons': 283392, 'active_neuron_fraction': 1.0, 'executed_flops_ratio': 1.0, 'sparse_nf4_bytes': 0}",
+    "LLM_1 [[1049, 1044, 1032, 1050, 1044]] 1 4 {'execution_mode': 'auto', 'sparse_layers': 0, 'total_layers': 26, 'top_mass': None, 'teal_sparsity': 0.0, 'active_neurons': 239616, 'resident_neurons': 239616, 'active_neuron_fraction': 1.0, 'executed_flops_ratio': 1.0, 'sparse_nf4_bytes': 0}",
+    "growth 1 [[504, 825, 311, 5779]]",
+    "adapted {'execution_mode': 'auto', 'sparse_layers': 0, 'total_layers': 36, 'top_mass': None, 'teal_sparsity': 0.0, 'active_neurons': 239076, 'resident_neurons': 283392, 'active_neuron_fraction': 0.8436, 'executed_flops_ratio': 1.0, 'sparse_nf4_bytes': 0}",
+    "ok",
+    "test_private_drafts_and_release (test_peer_graphs.PeerBudgetTests.test_private_drafts_and_release) ... ok",
+    "test_changed_file_invalidates_evidence (test_project.TestProject.test_changed_file_invalidates_evidence) ... ok",
+    "test_independent_failure (test_project.TestProject.test_independent_failure) ... ok",
+    "test_nonproof (test_project.TestProject.test_nonproof) ... ok",
+    "test_preserve_existing_test (test_project.TestProject.test_preserve_existing_test) ... ok",
+    "test_success_and_scope (test_project.TestProject.test_success_and_scope) ... ok",
+    "test_terminal (test_project.TestProject.test_terminal) ... ok",
+    "",
+    "----------------------------------------------------------------------",
+    "Ran 44 tests in 92.377s",
+    "",
+    "OK"
+  ]
+}

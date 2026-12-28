@@ -1,0 +1,19 @@
+# Explicit files containing absolute local paths
+/.i180/checkpoints/manifest.json
+/.i180/memory.sqlite
+/.nf4_cache/jet-nemotron-4b_slim_1fbca36d2a/meta.json
+/.nf4_cache/ministral-3-3b-instruct-bf16-repaired_slim_9d9011dd7b/meta.json
+/__pycache__/cli.cpython-312.pyc
+/agent/__pycache__/__init__.cpython-312.pyc
+/agent/__pycache__/agent.cpython-312.pyc
+/core/__pycache__/code_chain.cpython-312.pyc
+/core/__pycache__/constrained_json.cpython-312.pyc
+/core/__pycache__/council.cpython-312.pyc
+/core/__pycache__/engine.cpython-312.pyc
+/core/__pycache__/feedback.cpython-312.pyc
+/core/__pycache__/membrane.cpython-312.pyc
+/core/__pycache__/shared_weights.cpython-312.pyc
+/core/__pycache__/turn_state.cpython-312.pyc
+/ui/__pycache__/desktop.cpython-312.pyc
+/vault/errors_r_minus/feedback-c98424b97dfbf633abf0cc93d4af318bf924d165d88313632f8b54fc1972ac52.md
+/vault/ledger/chain.jsonl

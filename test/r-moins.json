@@ -1,0 +1,794 @@
+[
+  {
+    "task": "t1_heat_cn",
+    "run": "1798449661677183300",
+    "block": {
+      "block_hash": "af89b130576451785c8997053bafb1f73d0a22a527b179108a495f7f69170a6a",
+      "content_sha256": "380a1586bf997eaf240e03b65a64d566673cecf1945076a61ad197c273c68d3a",
+      "cross_links": [],
+      "dependencies": {},
+      "evidence": {
+        "proof_sha": ""
+      },
+      "formulas": [],
+      "index": 8,
+      "kind": "r_minus",
+      "meta": {
+        "active": true,
+        "avoid_rule": "Fix root cause in the failing module and re-run test until exit_code=0",
+        "count": 1,
+        "created": 1798449684298050800,
+        "event": "55287fccd1a8405b9b3cc77a41f1d58b",
+        "id": "0af1f61c4d2d030bd74f6c3c48835951",
+        "polarity": "R-",
+        "proof_sha": "",
+        "role": "LLM_1",
+        "scope": "a54158e18b4928cf8599395b3f4d7a2ea3d89916f0706295317b099dbefa8eb2",
+        "source": "terminal",
+        "symptom": "exit=1: EE ====================================================================== ERROR: test_first (__main__.NumericalTests.test_first) ---------------------------------------------------",
+        "target": "python test_heat_cn.py",
+        "turn": "1"
+      },
+      "note": "exit=1: EE ====================================================================== ERROR: test_first (__main__.NumericalTests.test_first) ---------------------------------------------------",
+      "prev_hash": "cab59a27b2d14f76a81ed2f438d2fd6fe37c198a87ea5f274eac62600fbb3505",
+      "schema": "swiftlean_code_chain_v1",
+      "status": "error",
+      "symbols_delta": {
+        "added": [],
+        "modified": [],
+        "removed": []
+      },
+      "target": "python test_heat_cn.py",
+      "timestamp": "2026-12-28T09:21:24Z"
+    },
+    "vault_match": true
+  },
+  {
+    "task": "t1_heat_cn",
+    "run": "1798449868568954000",
+    "block": {
+      "block_hash": "a7af3fa3717f21fdbdf8147c04baa45e014fd4f3814418e4151b341818c9f296",
+      "content_sha256": "ec2f82c973320af99807885764fb9a8c59ca8b2b3855689131a378e63685bd4d",
+      "cross_links": [],
+      "dependencies": {},
+      "evidence": {
+        "proof_sha": ""
+      },
+      "formulas": [],
+      "index": 9,
+      "kind": "r_minus",
+      "meta": {
+        "active": true,
+        "avoid_rule": "Fix root cause in the failing module and re-run test until exit_code=0",
+        "count": 1,
+        "created": 1798449890886135200,
+        "event": "6f1e6ec2346e49d393d042a0232d36a7",
+        "id": "a8bfbc1e8c229b2d02101d71cc8d8afa",
+        "polarity": "R-",
+        "proof_sha": "",
+        "role": "LLM_1",
+        "scope": "a54158e18b4928cf8599395b3f4d7a2ea3d89916f0706295317b099dbefa8eb2",
+        "source": "terminal",
+        "symptom": "exit=1: FF ====================================================================== FAIL: test_1 (__main__.NumericalTests.test_1) ------------------------------------------------------------",
+        "target": "python test_heat_cn.py",
+        "turn": "1"
+      },
+      "note": "exit=1: FF ====================================================================== FAIL: test_1 (__main__.NumericalTests.test_1) ------------------------------------------------------------",
+      "prev_hash": "f31e8d1860359a7db0769b73e12037d7b956c998b087cf9b3dd55cb70b2a89f6",
+      "schema": "swiftlean_code_chain_v1",
+      "status": "error",
+      "symbols_delta": {
+        "added": [],
+        "modified": [],
+        "removed": []
+      },
+      "target": "python test_heat_cn.py",
+      "timestamp": "2026-12-28T09:24:50Z"
+    },
+    "vault_match": true
+  },
+  {
+    "task": "t1_heat_cn",
+    "run": "1798450055882898400",
+    "block": {
+      "block_hash": "4bf47ed4e24d0e166b01588642787aca7cc1048a7f18c02134f794f666718e76",
+      "content_sha256": "ea8661e2013916a897212f5a1ce7dcb63451da48d328cb1c6a18d9fbe17fd87c",
+      "cross_links": [],
+      "dependencies": {},
+      "evidence": {
+        "proof_sha": ""
+      },
+      "formulas": [],
+      "index": 7,
+      "kind": "r_minus",
+      "meta": {
+        "active": true,
+        "avoid_rule": "Fix root cause in the failing module and re-run test until exit_code=0",
+        "count": 1,
+        "created": 1798450064591732500,
+        "event": "26bfdfb8989e4f1fb8e47c2e5361b995",
+        "id": "29210eb10c10ff29bf2ed33b2d9b072b",
+        "polarity": "R-",
+        "proof_sha": "",
+        "role": "LLM_1",
+        "scope": "a54158e18b4928cf8599395b3f4d7a2ea3d89916f0706295317b099dbefa8eb2",
+        "source": "terminal",
+        "symptom": "exit=1: .E ====================================================================== ERROR: test_2 (__main__.NumericalTests.test_2) -----------------------------------------------------------",
+        "target": "python test_heat_cn.py",
+        "turn": "1"
+      },
+      "note": "exit=1: .E ====================================================================== ERROR: test_2 (__main__.NumericalTests.test_2) -----------------------------------------------------------",
+      "prev_hash": "59f2a48b4bfe25543b7cea9c12c976b202b2768705eb3ffed9e121e80e4f1744",
+      "schema": "swiftlean_code_chain_v1",
+      "status": "error",
+      "symbols_delta": {
+        "added": [],
+        "modified": [],
+        "removed": []
+      },
+      "target": "python test_heat_cn.py",
+      "timestamp": "2026-12-28T09:27:44Z"
+    },
+    "vault_match": true
+  },
+  {
+    "task": "t2_kepler_verlet",
+    "run": "1798449623451364000",
+    "block": {
+      "block_hash": "84d66729031a6047ea1c18eb5832e2548aef9ddac6981b28f398e0b6e0158b6c",
+      "content_sha256": "3758c0833bdb3ad4c728682147d392d1bb34fd004d0ef07682151e2bfa3451b1",
+      "cross_links": [],
+      "dependencies": {},
+      "evidence": {
+        "proof_sha": ""
+      },
+      "formulas": [],
+      "index": 8,
+      "kind": "r_minus",
+      "meta": {
+        "active": true,
+        "avoid_rule": "Fix root cause in the failing module and re-run test until exit_code=0",
+        "count": 1,
+        "created": 1798449644654801300,
+        "event": "208792102f54480696a13f2d9e0c4143",
+        "id": "7bef885d459e9f7ed2b668dc237949f3",
+        "polarity": "R-",
+        "proof_sha": "",
+        "role": "LLM_1",
+        "scope": "717e6f79a46b495e4fc3694d153dc791f8431fbc8d9a022a59559576c293e43f",
+        "source": "terminal",
+        "symptom": "exit=1: .E ====================================================================== ERROR: test_second (__main__.NumericalTests.test_second) -------------------------------------------------",
+        "target": "python test_kepler_verlet.py",
+        "turn": "1"
+      },
+      "note": "exit=1: .E ====================================================================== ERROR: test_second (__main__.NumericalTests.test_second) -------------------------------------------------",
+      "prev_hash": "6ee51565f539c87dff1b996c2ba50b0bcab0a4d5bca5f8af30fd10ebbffa09b7",
+      "schema": "swiftlean_code_chain_v1",
+      "status": "error",
+      "symbols_delta": {
+        "added": [],
+        "modified": [],
+        "removed": []
+      },
+      "target": "python test_kepler_verlet.py",
+      "timestamp": "2026-12-28T09:20:44Z"
+    },
+    "vault_match": true
+  },
+  {
+    "task": "t3_qr_eigen",
+    "run": "1798449705240940400",
+    "block": {
+      "block_hash": "f96e226f3285af8fcb22e746b26ee5b1506f4f7fd89308150094c7b4f1c019f5",
+      "content_sha256": "0508ac2509fe66a2147baef56e660b66f5037796f6a83dee1898dc179f03bd26",
+      "cross_links": [],
+      "dependencies": {},
+      "evidence": {
+        "proof_sha": ""
+      },
+      "formulas": [],
+      "index": 8,
+      "kind": "r_minus",
+      "meta": {
+        "active": true,
+        "avoid_rule": "Fix root cause in the failing module and re-run test until exit_code=0",
+        "count": 1,
+        "created": 1798449740087894700,
+        "event": "b5dd86ea36824713863ebf348dcf9234",
+        "id": "02badc40f0db5926f9d9cc0a763168bd",
+        "polarity": "R-",
+        "proof_sha": "",
+        "role": "LLM_1",
+        "scope": "7d3a8958b45cf5378d4667893c59e4af77a9515b018aca8a9c7191f5547319b2",
+        "source": "terminal",
+        "symptom": "exit=1: EE ====================================================================== ERROR: test_first (__main__.NumericalTests.test_first) ---------------------------------------------------",
+        "target": "python test_qr_eigen.py",
+        "turn": "1"
+      },
+      "note": "exit=1: EE ====================================================================== ERROR: test_first (__main__.NumericalTests.test_first) ---------------------------------------------------",
+      "prev_hash": "83efa4f94a9fb9c56677f04415361aec1342267f8abc971f0ef7523046c6e6b2",
+      "schema": "swiftlean_code_chain_v1",
+      "status": "error",
+      "symbols_delta": {
+        "added": [],
+        "modified": [],
+        "removed": []
+      },
+      "target": "python test_qr_eigen.py",
+      "timestamp": "2026-12-28T09:22:20Z"
+    },
+    "vault_match": true
+  },
+  {
+    "task": "t3_qr_eigen",
+    "run": "1798449906866831400",
+    "block": {
+      "block_hash": "64c02735839783d88321e014282a085c191920f163f7c65e753fd45c5eeb94db",
+      "content_sha256": "705ef5fff1f3b12edc99158efc10d94a1ef98169d646e194571db3af16597ce1",
+      "cross_links": [],
+      "dependencies": {},
+      "evidence": {
+        "proof_sha": ""
+      },
+      "formulas": [],
+      "index": 11,
+      "kind": "r_minus",
+      "meta": {
+        "active": true,
+        "avoid_rule": "Fix root cause in the failing module and re-run test until exit_code=0",
+        "count": 1,
+        "created": 1798449931771015700,
+        "event": "5ee62cd6346040b88e5d885803a6eef2",
+        "id": "15e68097590caea3f89923ed7519f3f2",
+        "polarity": "R-",
+        "proof_sha": "",
+        "role": "LLM_1",
+        "scope": "7d3a8958b45cf5378d4667893c59e4af77a9515b018aca8a9c7191f5547319b2",
+        "source": "terminal",
+        "symptom": "exit=1: EE ====================================================================== ERROR: test_1 (__main__.NumericalTests.test_1) -----------------------------------------------------------",
+        "target": "python test_qr_eigen.py",
+        "turn": "1"
+      },
+      "note": "exit=1: EE ====================================================================== ERROR: test_1 (__main__.NumericalTests.test_1) -----------------------------------------------------------",
+      "prev_hash": "dd4aff6628f1e33204faff9f735e595531dae4ede822d4538c93f39d27851b13",
+      "schema": "swiftlean_code_chain_v1",
+      "status": "error",
+      "symbols_delta": {
+        "added": [],
+        "modified": [],
+        "removed": []
+      },
+      "target": "python test_qr_eigen.py",
+      "timestamp": "2026-12-28T09:25:31Z"
+    },
+    "vault_match": true
+  },
+  {
+    "task": "t3_qr_eigen",
+    "run": "1798450064675581000",
+    "block": {
+      "block_hash": "2e0a85678f55859bf00817359e6cade6a509f9cef24baabe43b5c00764f61ad8",
+      "content_sha256": "98ccd8c27c0a6d0a4ddf8877e85144dae6e5fe1b0fa7c115fdda39fa0660234f",
+      "cross_links": [],
+      "dependencies": {},
+      "evidence": {
+        "proof_sha": ""
+      },
+      "formulas": [],
+      "index": 8,
+      "kind": "r_minus",
+      "meta": {
+        "active": true,
+        "avoid_rule": "Fix root cause in the failing module and re-run test until exit_code=0",
+        "count": 1,
+        "created": 1798450082214611600,
+        "event": "f87ddf615a934df18e5a4e1f841e8026",
+        "id": "15e68097590caea3f89923ed7519f3f2",
+        "polarity": "R-",
+        "proof_sha": "",
+        "role": "LLM_1",
+        "scope": "7d3a8958b45cf5378d4667893c59e4af77a9515b018aca8a9c7191f5547319b2",
+        "source": "terminal",
+        "symptom": "exit=1: EE ====================================================================== ERROR: test_1 (__main__.NumericalTests.test_1) -----------------------------------------------------------",
+        "target": "python test_qr_eigen.py",
+        "turn": "1"
+      },
+      "note": "exit=1: EE ====================================================================== ERROR: test_1 (__main__.NumericalTests.test_1) -----------------------------------------------------------",
+      "prev_hash": "ed1bdc2b432f5d24ea5dd7ca03e61a063d02ccebc4d3781d582989f249eeed6f",
+      "schema": "swiftlean_code_chain_v1",
+      "status": "error",
+      "symbols_delta": {
+        "added": [],
+        "modified": [],
+        "removed": []
+      },
+      "target": "python test_qr_eigen.py",
+      "timestamp": "2026-12-28T09:28:02Z"
+    },
+    "vault_match": true
+  },
+  {
+    "task": "t3_qr_eigen",
+    "run": "1798450170303817700",
+    "block": {
+      "block_hash": "7d5e8a8b89ab06a44539cb6cad20a4fd45b4397fa075b8a83426b44d30a50624",
+      "content_sha256": "67d9148f0b3b58c1d14e5367ea8941b6053e1d50ff5f63392a9e6bb9d567abf6",
+      "cross_links": [],
+      "dependencies": {},
+      "evidence": {
+        "proof_sha": ""
+      },
+      "formulas": [],
+      "index": 9,
+      "kind": "r_minus",
+      "meta": {
+        "active": true,
+        "avoid_rule": "Fix root cause in the failing module and re-run test until exit_code=0",
+        "count": 1,
+        "created": 1798450186540499400,
+        "event": "507786c7f57748b4965e2ec78a623068",
+        "id": "4cfb53500e1548ef9bb6c8d18825b7b0",
+        "polarity": "R-",
+        "proof_sha": "",
+        "role": "LLM_1",
+        "scope": "7d3a8958b45cf5378d4667893c59e4af77a9515b018aca8a9c7191f5547319b2",
+        "source": "terminal",
+        "symptom": "exit=1: FF ====================================================================== FAIL: test_1 (__main__.NumericalTests.test_1) ------------------------------------------------------------",
+        "target": "python test_qr_eigen.py",
+        "turn": "1"
+      },
+      "note": "exit=1: FF ====================================================================== FAIL: test_1 (__main__.NumericalTests.test_1) ------------------------------------------------------------",
+      "prev_hash": "56b1c680a54cd27f2c08d01b90a6ec9fb5552892a81e8af364b9a5db853413eb",
+      "schema": "swiftlean_code_chain_v1",
+      "status": "error",
+      "symbols_delta": {
+        "added": [],
+        "modified": [],
+        "removed": []
+      },
+      "target": "python test_qr_eigen.py",
+      "timestamp": "2026-12-28T09:29:46Z"
+    },
+    "vault_match": true
+  },
+  {
+    "task": "t3_qr_eigen",
+    "run": "1798450219557671500",
+    "block": {
+      "block_hash": "3b162bc63db0b6188e1346a15d628e16791cca2d33b5fd3123dffa52860e56af",
+      "content_sha256": "41d0a3fef812388f733096560767e449976bf90afc6cf3bde996cca742d7dc9f",
+      "cross_links": [],
+      "dependencies": {},
+      "evidence": {
+        "proof_sha": ""
+      },
+      "formulas": [],
+      "index": 7,
+      "kind": "r_minus",
+      "meta": {
+        "active": true,
+        "avoid_rule": "Fix root cause in the failing module and re-run test until exit_code=0",
+        "count": 1,
+        "created": 1798450250673330200,
+        "event": "f5f4c56a22734b43925faa91a416676d",
+        "id": "13cf003f39b89f3c187c9b449a385049",
+        "polarity": "R-",
+        "proof_sha": "",
+        "role": "LLM_1",
+        "scope": "7d3a8958b45cf5378d4667893c59e4af77a9515b018aca8a9c7191f5547319b2",
+        "source": "terminal",
+        "symptom": "exit=1: FE ====================================================================== ERROR: test_2 (__main__.NumericalTests.test_2) -----------------------------------------------------------",
+        "target": "python test_qr_eigen.py",
+        "turn": "1"
+      },
+      "note": "exit=1: FE ====================================================================== ERROR: test_2 (__main__.NumericalTests.test_2) -----------------------------------------------------------",
+      "prev_hash": "113221cbc05f84011a40922ec19921cd88680e4dd8d624e5cdd7c91e3483883b",
+      "schema": "swiftlean_code_chain_v1",
+      "status": "error",
+      "symbols_delta": {
+        "added": [],
+        "modified": [],
+        "removed": []
+      },
+      "target": "python test_qr_eigen.py",
+      "timestamp": "2026-12-28T09:30:50Z"
+    },
+    "vault_match": true
+  },
+  {
+    "task": "t5_fix_rk4_vdp",
+    "run": "1798449297273575300",
+    "block": {
+      "block_hash": "842d3aa463b5bf6ab4b10fd3c77ea742ee93dde1c24e3e5986fd5504fb0f1da1",
+      "content_sha256": "d29e1e790fc3c1d65b281561d3fd22c3707daa7a13cc455ac220efd97c9b9a19",
+      "cross_links": [],
+      "dependencies": {},
+      "evidence": {
+        "proof_sha": ""
+      },
+      "formulas": [],
+      "index": 8,
+      "kind": "r_minus",
+      "meta": {
+        "active": true,
+        "avoid_rule": "Fix root cause in the failing module and re-run test until exit_code=0",
+        "count": 1,
+        "created": 1798449325837099100,
+        "event": "0fbc79adf9c14c7bb6e37b0c9c37093e",
+        "id": "39006e029986fa0e8f3c5d663f9a39e0",
+        "polarity": "R-",
+        "proof_sha": "",
+        "role": "LLM_1",
+        "scope": "3e7e5d5b34dd8c975f789048f96db19f919a1bbe86e702b021203271f4edd7e7",
+        "source": "terminal",
+        "symptom": "exit=1: EE ====================================================================== ERROR: test_harmonic_oscillator (__main__.TestVdpRK4.test_harmonic_oscillator) ---------------------------",
+        "target": "python test_vdp_rk4.py",
+        "turn": "1"
+      },
+      "note": "exit=1: EE ====================================================================== ERROR: test_harmonic_oscillator (__main__.TestVdpRK4.test_harmonic_oscillator) ---------------------------",
+      "prev_hash": "3359650a3cdae429f72ab17d79c619bca0f0e46841b2a7e74ce9eb6b6e459546",
+      "schema": "swiftlean_code_chain_v1",
+      "status": "error",
+      "symbols_delta": {
+        "added": [],
+        "modified": [],
+        "removed": []
+      },
+      "target": "python test_vdp_rk4.py",
+      "timestamp": "2026-12-28T09:15:25Z"
+    },
+    "vault_match": true
+  },
+  {
+    "task": "t5_fix_rk4_vdp",
+    "run": "1798449590105875300",
+    "block": {
+      "block_hash": "6af5d2c62699faee5f194e1d430b5a328f4195a9d24353e2755b66abb0b9ae29",
+      "content_sha256": "f2ef97ee6832209b30c4a98958f78fd0252af33cc4753ecd19d16fe4bb151bfa",
+      "cross_links": [],
+      "dependencies": {},
+      "evidence": {
+        "proof_sha": ""
+      },
+      "formulas": [],
+      "index": 7,
+      "kind": "r_minus",
+      "meta": {
+        "active": true,
+        "avoid_rule": "Fix root cause in the failing module and re-run test until exit_code=0",
+        "count": 1,
+        "created": 1798449599298264300,
+        "event": "f403389151394fb68a63b417b6a4e3d2",
+        "id": "288ad893197082a729484c1148ebfdb3",
+        "polarity": "R-",
+        "proof_sha": "",
+        "role": "LLM_1",
+        "scope": "3e7e5d5b34dd8c975f789048f96db19f919a1bbe86e702b021203271f4edd7e7",
+        "source": "terminal",
+        "symptom": "exit=1: FF ====================================================================== FAIL: test_first (__main__.NumericalTests.test_first) ----------------------------------------------------",
+        "target": "python test_vdp_rk4.py",
+        "turn": "1"
+      },
+      "note": "exit=1: FF ====================================================================== FAIL: test_first (__main__.NumericalTests.test_first) ----------------------------------------------------",
+      "prev_hash": "4582206f322ba8f813e18e04a890a4b68e56e338179ca9e3af3b08933bee017d",
+      "schema": "swiftlean_code_chain_v1",
+      "status": "error",
+      "symbols_delta": {
+        "added": [],
+        "modified": [],
+        "removed": []
+      },
+      "target": "python test_vdp_rk4.py",
+      "timestamp": "2026-12-28T09:19:59Z"
+    },
+    "vault_match": true
+  },
+  {
+    "task": "t5_fix_rk4_vdp",
+    "run": "1798450033054428800",
+    "block": {
+      "block_hash": "bc97c78025002a0aa3d04f14c05a8487ddb210e5477e0c6997212f361c9444fd",
+      "content_sha256": "a29e9fe10ee79d2c8e8104267fa07e4078d70e71da1fd41bf7ca3b1b1dea5d66",
+      "cross_links": [],
+      "dependencies": {},
+      "evidence": {
+        "proof_sha": ""
+      },
+      "formulas": [],
+      "index": 8,
+      "kind": "r_minus",
+      "meta": {
+        "active": true,
+        "avoid_rule": "Fix root cause in the failing module and re-run test until exit_code=0",
+        "count": 1,
+        "created": 1798450040083876200,
+        "event": "fd025861d1d6403b8c18bedc0cdb6b7b",
+        "id": "6991085bedbbe4b81548b58410791992",
+        "polarity": "R-",
+        "proof_sha": "",
+        "role": "LLM_1",
+        "scope": "3e7e5d5b34dd8c975f789048f96db19f919a1bbe86e702b021203271f4edd7e7",
+        "source": "terminal",
+        "symptom": "exit=1: EE ====================================================================== ERROR: test_1 (__main__.NumericalTests.test_1) -----------------------------------------------------------",
+        "target": "python test_vdp_rk4.py",
+        "turn": "1"
+      },
+      "note": "exit=1: EE ====================================================================== ERROR: test_1 (__main__.NumericalTests.test_1) -----------------------------------------------------------",
+      "prev_hash": "c24e3fb734585cbc3e9f56fcaedd431a9aab36a37c90e2a5497a26ae985f9608",
+      "schema": "swiftlean_code_chain_v1",
+      "status": "error",
+      "symbols_delta": {
+        "added": [],
+        "modified": [],
+        "removed": []
+      },
+      "target": "python test_vdp_rk4.py",
+      "timestamp": "2026-12-28T09:27:20Z"
+    },
+    "vault_match": true
+  },
+  {
+    "task": "t6_fix_boris_lorentz",
+    "run": "1798449218680987500",
+    "block": {
+      "block_hash": "53ae04663c6b68adea3961ebaf25943e2b54e0d39e627061ab1915a391131ed0",
+      "content_sha256": "c2fc18acdab4a119e06bae29b94598f5607d6b49f9020738046df4671d29d4b7",
+      "cross_links": [],
+      "dependencies": {},
+      "evidence": {
+        "proof_sha": ""
+      },
+      "formulas": [],
+      "index": 8,
+      "kind": "r_minus",
+      "meta": {
+        "active": true,
+        "avoid_rule": "Fix root cause in the failing module and re-run test until exit_code=0",
+        "count": 1,
+        "created": 1798449275961071000,
+        "event": "a947026b67e54449a643be9e22e16270",
+        "id": "1e972029576115dffe765dda9aaefd5d",
+        "polarity": "R-",
+        "proof_sha": "",
+        "role": "LLM_1",
+        "scope": "fc1cda30c50005c902faede99b2a1ed1eef2559095f8db5f3704619502977ace",
+        "source": "terminal",
+        "symptom": "exit=1: F. ====================================================================== FAIL: test_ExB_drift (__main__.TestBoris.test_ExB_drift) -------------------------------------------------",
+        "target": "python test_boris.py",
+        "turn": "1"
+      },
+      "note": "exit=1: F. ====================================================================== FAIL: test_ExB_drift (__main__.TestBoris.test_ExB_drift) -------------------------------------------------",
+      "prev_hash": "9c0655d8bb9a8f52d0ae3af468c5ca18b7a2f3266a45a5d8ca0ae15645f30252",
+      "schema": "swiftlean_code_chain_v1",
+      "status": "error",
+      "symbols_delta": {
+        "added": [],
+        "modified": [],
+        "removed": []
+      },
+      "target": "python test_boris.py",
+      "timestamp": "2026-12-28T09:14:35Z"
+    },
+    "vault_match": true
+  },
+  {
+    "task": "t6_fix_boris_lorentz",
+    "run": "1798449599364683500",
+    "block": {
+      "block_hash": "860d3d340935c7eb8073cb972af9d60222354bdf98b29d49dec553c641a77acd",
+      "content_sha256": "b367ebb260de7f9738f32331391817d9352dd3e12ba196328569fd44d8d0ab4f",
+      "cross_links": [],
+      "dependencies": {},
+      "evidence": {
+        "proof_sha": ""
+      },
+      "formulas": [],
+      "index": 8,
+      "kind": "r_minus",
+      "meta": {
+        "active": true,
+        "avoid_rule": "Fix root cause in the failing module and re-run test until exit_code=0",
+        "count": 1,
+        "created": 1798449623382710300,
+        "event": "3f733378cad1472cad7d98f8c6671553",
+        "id": "801c808bcf93d534b4322f7219ae089a",
+        "polarity": "R-",
+        "proof_sha": "",
+        "role": "LLM_1",
+        "scope": "fc1cda30c50005c902faede99b2a1ed1eef2559095f8db5f3704619502977ace",
+        "source": "terminal",
+        "symptom": "exit=1: .F ====================================================================== FAIL: test_second (__main__.NumericalTests.test_second) --------------------------------------------------",
+        "target": "python test_boris.py",
+        "turn": "1"
+      },
+      "note": "exit=1: .F ====================================================================== FAIL: test_second (__main__.NumericalTests.test_second) --------------------------------------------------",
+      "prev_hash": "dfed91165f8f95e49fca5fa4d3c74d9a4d4abf0f31bea19493260d208cafecfe",
+      "schema": "swiftlean_code_chain_v1",
+      "status": "error",
+      "symbols_delta": {
+        "added": [],
+        "modified": [],
+        "removed": []
+      },
+      "target": "python test_boris.py",
+      "timestamp": "2026-12-28T09:20:23Z"
+    },
+    "vault_match": true
+  },
+  {
+    "task": "t6_fix_boris_lorentz",
+    "run": "1798450040159168100",
+    "block": {
+      "block_hash": "bc8a8d96a42b3cd836c481d5bfef5584d8717fbd2904563ce924a4a4a894d716",
+      "content_sha256": "743de121e10936727a823c553e682443fef9f97e6f64daeed7ebbf6028d4bb3a",
+      "cross_links": [],
+      "dependencies": {},
+      "evidence": {
+        "proof_sha": ""
+      },
+      "formulas": [],
+      "index": 8,
+      "kind": "r_minus",
+      "meta": {
+        "active": true,
+        "avoid_rule": "Fix root cause in the failing module and re-run test until exit_code=0",
+        "count": 1,
+        "created": 1798450048646341100,
+        "event": "778013ab29d54f8db97acfdd6bea0971",
+        "id": "83882c2c98c78212b25df596c3db8f17",
+        "polarity": "R-",
+        "proof_sha": "",
+        "role": "LLM_1",
+        "scope": "fc1cda30c50005c902faede99b2a1ed1eef2559095f8db5f3704619502977ace",
+        "source": "terminal",
+        "symptom": "exit=1: .E ====================================================================== ERROR: test_2 (__main__.NumericalTests.test_2) -----------------------------------------------------------",
+        "target": "python test_boris.py",
+        "turn": "1"
+      },
+      "note": "exit=1: .E ====================================================================== ERROR: test_2 (__main__.NumericalTests.test_2) -----------------------------------------------------------",
+      "prev_hash": "cc18f94bf1b3240017a6bdaea8cd164118156e5a8c6521571dbbabec4151329a",
+      "schema": "swiftlean_code_chain_v1",
+      "status": "error",
+      "symbols_delta": {
+        "added": [],
+        "modified": [],
+        "removed": []
+      },
+      "target": "python test_boris.py",
+      "timestamp": "2026-12-28T09:27:28Z"
+    },
+    "vault_match": true
+  },
+  {
+    "task": "t7_fix_fft_cooley",
+    "run": "1798449563229158400",
+    "block": {
+      "block_hash": "a62a4b17b0648b62f5fc71796e27472d40b6d9fe1b2de6ece237039eaa0eb3e6",
+      "content_sha256": "ab4afe44470fea9721f24d2b1c579f4dd1fbd2821858f96ccb792ea307ca37e0",
+      "cross_links": [],
+      "dependencies": {},
+      "evidence": {
+        "proof_sha": ""
+      },
+      "formulas": [],
+      "index": 7,
+      "kind": "r_minus",
+      "meta": {
+        "active": true,
+        "avoid_rule": "Fix root cause in the failing module and re-run test until exit_code=0",
+        "count": 1,
+        "created": 1798449590032318700,
+        "event": "4a9743b6bdbb41e9a044ea53fbb3ebc8",
+        "id": "97681f495f6b93f2880eb7f11c2d016b",
+        "polarity": "R-",
+        "proof_sha": "",
+        "role": "LLM_1",
+        "scope": "0001da235a45d8b61044d1bc50ca4a621471b85616d92640aa99cd811a312984",
+        "source": "terminal",
+        "symptom": "exit=1: E. ====================================================================== ERROR: test_first (__main__.NumericalTests.test_first) ---------------------------------------------------",
+        "target": "python test_fft_lib.py",
+        "turn": "1"
+      },
+      "note": "exit=1: E. ====================================================================== ERROR: test_first (__main__.NumericalTests.test_first) ---------------------------------------------------",
+      "prev_hash": "69483a8e1d63b45c434662ee69a55e867ac781676f1c148a0df917c9863fb8ab",
+      "schema": "swiftlean_code_chain_v1",
+      "status": "error",
+      "symbols_delta": {
+        "added": [],
+        "modified": [],
+        "removed": []
+      },
+      "target": "python test_fft_lib.py",
+      "timestamp": "2026-12-28T09:19:50Z"
+    },
+    "vault_match": true
+  },
+  {
+    "task": "t8_fix_double_pendulum",
+    "run": "1798449644724634100",
+    "block": {
+      "block_hash": "3b2691c3158e8c2942d179c1f5ca955d48fbd52f9adf90b0975b380f95e22fa8",
+      "content_sha256": "9f96b684521fb901acb959eaf8fcf131be55cb9a797933e9dbbc6b7daff1e77b",
+      "cross_links": [],
+      "dependencies": {},
+      "evidence": {
+        "proof_sha": ""
+      },
+      "formulas": [],
+      "index": 4,
+      "kind": "r_minus",
+      "meta": {
+        "active": true,
+        "avoid_rule": "",
+        "count": 1,
+        "created": 1798449661593374600,
+        "event": "40339eb2f139496da9ae4a7a3601cc37",
+        "id": "9f2b2886641aeb6272cf1e3fa6a31e72",
+        "polarity": "R-",
+        "proof_sha": "",
+        "role": "LLM_1",
+        "scope": "76bfefa026704a17ea16b6a8417f1572cbb39aa4bb3c231ff26bf48f94712808",
+        "source": "step",
+        "symptom": "invalid syntax (<unknown>, line 1)",
+        "target": "energy,derivs",
+        "turn": "1"
+      },
+      "note": "invalid syntax (<unknown>, line 1)",
+      "prev_hash": "dfb9d7052e1dec563ad6a1d1eaa743cce3ffb3b03c01fe1d02d16e57158f58d3",
+      "schema": "swiftlean_code_chain_v1",
+      "status": "error",
+      "symbols_delta": {
+        "added": [],
+        "modified": [],
+        "removed": []
+      },
+      "target": "energy,derivs",
+      "timestamp": "2026-12-28T09:21:01Z"
+    },
+    "vault_match": true
+  },
+  {
+    "task": "t8_fix_double_pendulum",
+    "run": "1798449846845496600",
+    "block": {
+      "block_hash": "cbba4520bfc7e9dd389e73a994d8ef8a95a2b29a9f0add16e86a84d4703e3a56",
+      "content_sha256": "afe7532079fa9a1ab7dd09d04398ee134fa4d22788620b86688dfde0e0d259ca",
+      "cross_links": [],
+      "dependencies": {},
+      "evidence": {
+        "proof_sha": ""
+      },
+      "formulas": [],
+      "index": 10,
+      "kind": "r_minus",
+      "meta": {
+        "active": true,
+        "avoid_rule": "Fix root cause in the failing module and re-run test until exit_code=0",
+        "count": 1,
+        "created": 1798449868501466600,
+        "event": "3a328efba902494cba1e227c3fcbb230",
+        "id": "8c4a0983a327d4b58e919823306c97d2",
+        "polarity": "R-",
+        "proof_sha": "",
+        "role": "LLM_1",
+        "scope": "76bfefa026704a17ea16b6a8417f1572cbb39aa4bb3c231ff26bf48f94712808",
+        "source": "terminal",
+        "symptom": "exit=1: F. ====================================================================== FAIL: test_1 (__main__.NumericalTests.test_1) ------------------------------------------------------------",
+        "target": "python test_pendulum.py",
+        "turn": "1"
+      },
+      "note": "exit=1: F. ====================================================================== FAIL: test_1 (__main__.NumericalTests.test_1) ------------------------------------------------------------",
+      "prev_hash": "fa7edeac8a0c9f5948a791e850b2940f1a63d7e1c66593682a082dde736f15e6",
+      "schema": "swiftlean_code_chain_v1",
+      "status": "error",
+      "symbols_delta": {
+        "added": [],
+        "modified": [],
+        "removed": []
+      },
+      "target": "python test_pendulum.py",
+      "timestamp": "2026-12-28T09:24:28Z"
+    },
+    "vault_match": true
+  }
+]

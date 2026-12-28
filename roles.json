@@ -1,0 +1,37 @@
+{
+  "schema": "role_table_v1",
+  "roles": {
+    "LLM_1": {
+      "role": "LLM_1",
+      "model_id": "mistralai/Ministral-3-3B-Instruct-2512-BF16",
+      "model_path": "models/ministral-3-3b-instruct-bf16-repaired",
+      "description": "Generalist peer 1: orchestration, conversation, planning, instruction following, structured production, writing, code, tool use",
+      "policy": "always_resident",
+      "priority": 100,
+      "attention": "auto",
+      "weight_bytes_est": 1739913472,
+      "kv_bytes_per_token_est": 106496,
+      "native_context": 262144,
+      "default_min_kv_tokens": 1024,
+      "active_fraction": 0.95,
+      "compact_system_prompt": "You are a concise, precise generalist AI assistant.",
+      "tied_embed_nf4": true
+    },
+    "LLM_2": {
+      "role": "LLM_2",
+      "model_id": "jet-ai/Jet-Nemotron-4B",
+      "model_path": "models/jet-nemotron-4b",
+      "description": "Generalist peer 2: independent peer verification, reasoning, long-context analysis, summarization, synthesis",
+      "policy": "hot_swap_offload",
+      "priority": 80,
+      "attention": "auto",
+      "weight_bytes_est": 1653708390,
+      "kv_bytes_per_token_est": 10240,
+      "native_context": 32768,
+      "default_min_kv_tokens": 1024,
+      "active_fraction": 0.6,
+      "tied_embed_nf4": true,
+      "ffn_keep_ratio": 0.72
+    }
+  }
+}
