@@ -42,7 +42,14 @@ python cli.py probe
 
 The optional `cuda_sparse` and `data` extras provide CuPy kernels and spreadsheet support. The desktop interface uses Tkinter.
 
-**Model weights are separate from the tracked source.** Supply complete local checkpoints, including configurations, tokenizers, weight indexes, all weight shards and any required model code. The default paths in [roles.json](roles.json) are relative to the repository root.
+**The two checkpoints are included through Git LFS.** Install Git LFS before cloning. The full checkout downloads about 19.4 GB of LFS objects. The default model paths in [roles.json](roles.json) are relative to the repository root.
+
+```bash
+git lfs install
+git clone https://github.com/karimkhemkapital/khemkapital-agent.git
+cd khemkapital-agent
+git lfs pull
+```
 
 ```text
 models/
@@ -54,7 +61,7 @@ The Ministral directory refers to the repaired checkpoint used by this configura
 
 ### 2. Prepare the runtime
 
-Build the NF4 disk cache to reuse quantized weights across sessions.
+Run prequantization once to build a cache for your machine. Cache keys and source fingerprints depend on local paths and file metadata.
 
 ```bash
 python cli.py prequant --roles roles.json --dtype float16
@@ -322,7 +329,7 @@ Khemkapital-Agent/
 ├── api/                 Local HTTP server
 ├── ui/                  Native desktop application
 ├── skills/              Reference material for integrated capabilities
-├── models/              Local checkpoints supplied separately
+├── models/              Checkpoints distributed via Git LFS
 ├── vault/               Local Markdown memory and CodeChain journal
 ├── test/                Published benchmark evidence
 ├── roles.json           Model paths, memory policies and neuron budgets

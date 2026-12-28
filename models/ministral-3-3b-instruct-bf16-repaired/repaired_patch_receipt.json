@@ -1,0 +1,17 @@
+{
+  "source": "models\\ministral-3-3b-instruct-bf16",
+  "destination": "models\\ministral-3-3b-instruct-bf16-repaired",
+  "patch": "__00 antigravity test audite et fichier hors projet/contrastive_results/code_repair/patch_full23_win.json",
+  "alpha": -0.5,
+  "columns_modified": 16,
+  "layers_modified": [
+    7,
+    8,
+    10,
+    11,
+    15,
+    17,
+    23
+  ],
+  "patch_meta_count": 16
+}
