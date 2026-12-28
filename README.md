@@ -29,18 +29,9 @@ The same principle applies to agent instructions. File operations, numerical che
 
 ## Quick start
 
-Use Python 3.10 or later. The measured GPU configuration used Python 3.12.10, PyTorch 2.12.0+cu126, CUDA 12.6, Transformers 5.14.1 and bitsandbytes 0.49.2 on Windows.
+Use Python 3.10 or later. The measured GPU configuration used Python 3.12.10, PyTorch 2.12.0+cu126, CUDA 12.6, Transformers 5.14.1 and bitsandbytes 0.49.2 with Accelerate 1.14.0 on Windows.
 
 ### 1. Prepare the models
-
-Run the commands from the repository root. Install a CUDA-enabled PyTorch build compatible with your GPU and driver, then install the project and its NF4 dependencies.
-
-```bash
-python -m pip install -e ".[nf4,safetensors]"
-python cli.py probe
-```
-
-The optional `cuda_sparse` and `data` extras provide CuPy kernels and spreadsheet support. The desktop interface uses Tkinter.
 
 **The two checkpoints are included through Git LFS.** Install Git LFS before cloning. The full checkout downloads about 19.4 GB of LFS objects. The default model paths in [roles.json](roles.json) are relative to the repository root.
 
@@ -59,19 +50,26 @@ models/
 
 The Ministral directory refers to the repaired checkpoint used by this configuration. If the files live elsewhere, update each role’s `model_path` before starting.
 
+Run the commands from the repository root. Install a CUDA-enabled PyTorch build compatible with your GPU and driver, then install the project and its NF4 dependencies.
+
+```bash
+python -m pip install -e ".[nf4,safetensors]"
+python cli.py probe
+```
+
+The optional `cuda_sparse` and `data` extras provide CuPy kernels and spreadsheet support. The desktop interface uses Tkinter.
+
 ### 2. Prepare the runtime
 
-Run prequantization once to build a cache for your machine. Cache keys and source fingerprints depend on local paths and file metadata.
+To use the same NF4 weights as the reference PC, run this once after cloning. It checks both model configurations, the ten Safetensors shards and the two NF4 weight files against [the release manifest](release_nf4.json). It installs local copies using paths specific to your machine. Allow about 3.8 GB of additional disk space.
 
 ```bash
-python cli.py prequant --roles roles.json --dtype float16
+python install_nf4.py
 ```
 
-To enable the optional latent bridge, calibrate the adapters for the configured pair.
+If you move the checkout, run the installer again. It leaves existing caches intact. The two membrane adapters are already included. To train new adapters, use `python cli.py align-membrane --roles roles.json --nf4 --d-z 128 --steps 200` in a separate checkout.
 
-```bash
-python cli.py align-membrane --roles roles.json --nf4 --d-z 128 --steps 200
-```
+For a fresh quantization experiment, use `python cli.py prequant --roles roles.json --dtype float16` in a separate checkout. Recalibration can change output tokens. Skip this step when reproducing the reference setup.
 
 ### 3. Choose an interface
 
